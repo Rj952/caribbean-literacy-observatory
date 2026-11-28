@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-11-28",
-  "updated": "2026-11-28T10:47:52.000Z",
+  "updated": "2026-11-28T18:18:02.830Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -29,7 +29,7 @@
    "url": "https://ourworldindata.org/grapher/literacy-rate-by-country"
   },
   {
-   "label": "UN SDG Report 2026 \u2014 Goal 4",
+   "label": "UN SDG Report 2026 — Goal 4",
    "detail": "Reports 273 million children and young people out of school and low reading and mathematics proficiency worldwide.",
    "url": "https://unstats.un.org/sdgs/report/2026/goal-04/"
   }
@@ -93,7 +93,7 @@
   {
    "id": "n-2026-08-24-gleaner-grade7",
    "date": "2026-08-24",
-   "title": "Reading renaissance \u2014 results continue to give implementers of grade-seven literacy initiative reason to smile",
+   "title": "Reading renaissance — results continue to give implementers of grade-seven literacy initiative reason to smile",
    "source": "The Gleaner",
    "url": "https://jamaica-gleaner.com/index%2ephp/article/news/20260824/reading-renaissance-results-continue-give-implementers-grade-seven-literacy",
    "country": "JAM",
@@ -171,7 +171,7 @@
    "id": "n-uwi-mori-coy",
    "date": "",
    "title": "LITERACY: AI-Powered Reading Support for Classrooms",
-   "source": "UWI Mona \u2014 MORI research spotlight",
+   "source": "UWI Mona — MORI research spotlight",
    "url": "https://www.mona.uwi.edu/mori/research-spotlight/literacy-ai-powered-reading-support-classrooms",
    "country": "JAM",
    "topic": "Digital and AI literacy",
