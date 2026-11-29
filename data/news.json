@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-11-28",
-  "updated": "2026-11-28T18:18:02.830Z",
+  "edition": "2026-11-29",
+  "updated": "2026-11-29T10:48:35.580Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,11 +9,11 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "points": [
-   "Hurricane recovery is shaping literacy work in western Jamaica: The Gleaner reports that a WestEd-led reading and numeracy intervention in St James will extend to Falmouth, Trelawny, from January 2027, targeting students affected by Hurricane Melissa.",
-   "Private-sector partnerships remain a recurring delivery model for school literacy support in Jamaica, with hotel and service-club funding sitting alongside Ministry programmes.",
-   "Secondary-level literacy stays on the agenda after mid-November commentary on students entering high school below proficiency in language arts.",
+   "School libraries in the OECS: the Antiguan Trumpet reports a new phase of a Sandals Foundation and Hands Across the Sea project stocking libraries at five Antiguan schools, which it says reach 1,192 students.",
+   "Philanthropic and private-sector partners continue to carry much of the region's reading-materials work, from Antigua's school libraries to the hotel-backed WestEd programme heading to Trelawny, Jamaica, in January 2027.",
+   "Little else new this week: searches across Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, CXC and the multilateral agencies surfaced no further verifiable literacy releases dated in the last seven days.",
    "Data watch: this run could not reach the World Bank API, so the dashboard still reflects the series last updated on 11 November 2026."
   ]
  },
@@ -35,6 +35,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-11-25-trumpet-antigua",
+   "date": "2026-11-25",
+   "title": "Literacy Project Reaches Nearly 1,200 Students Across Five Schools",
+   "source": "Antiguan Trumpet",
+   "url": "https://antiguantrumpet.com/2026/11/literacy-project-reaches-nearly-1200-students-across-five-schools/",
+   "country": "ATG",
+   "topic": "School libraries",
+   "type": "news",
+   "summary": "A Sandals Foundation and Hands Across the Sea partnership has begun a further phase of its school library work in Antigua, adding books, learning resources and library signage at five schools. The outlet reports 1,192 students benefiting and an investment of EC$54,607."
+  },
   {
    "id": "n-2026-11-27-gleaner-wested",
    "date": "2026-11-27",
