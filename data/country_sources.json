@@ -16,7 +16,7 @@
    "survey",
    "database"
   ],
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "procedure": "docs/COVERAGE-AUDIT.md"
  },
  "records": [
@@ -1421,6 +1421,63 @@
     "checked_on": "2026-11-27",
     "level": "Listed by search; live check by link test"
    }
+  },
+  {
+   "id": "jam-moeyi-education-statistics-2018-2019",
+   "countries": [
+    "JAM"
+   ],
+   "categories": [
+    "ministry"
+   ],
+   "title": "Education Statistics 2018–2019",
+   "publisher": "Ministry of Education, Youth and Information, Jamaica (Planning and Development Division)",
+   "url": "https://uwispace.sta.uwi.edu/items/ea167028-d19e-4f6f-bd3d-f81e053f2023",
+   "year": 2019,
+   "literacy": "Examination section with national assessment results, including a Grade Four Literacy Test table and Language Arts scores for GSAT and the Grade Nine Achievement Test.",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-11-29",
+    "level": "Full page opened"
+   }
+  },
+  {
+   "id": "tto-education-statistics-digest-2019-2020",
+   "countries": [
+    "TTO"
+   ],
+   "categories": [
+    "ministry"
+   ],
+   "title": "2019/2020 Education Statistics Digest",
+   "publisher": "Ministry of Education, Trinidad and Tobago (Educational Planning Division)",
+   "url": "https://storage.moe.gov.tt/corporate/2022/12/2019-2020-EDUCATION-STATISTICS-DIGEST-ccd-1.pdf",
+   "year": 2022,
+   "literacy": "Secondary Entrance Assessment 2020 results by subject and CSEC attainment of five or more subjects including English A.",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-11-29",
+    "level": "Full page opened"
+   }
+  },
+  {
+   "id": "brb-primary-reading-survey-1984",
+   "countries": [
+    "BRB"
+   ],
+   "categories": [
+    "assessment"
+   ],
+   "title": "Primary School Reading Survey: Report",
+   "publisher": "Ministry of Education, Barbados (catalogue record in the UWI library repository)",
+   "url": "https://uwispace.sta.uwi.edu/items/95371d9e-f1fa-4541-b8f6-f0eafcf7599a",
+   "year": 1984,
+   "literacy": "National survey of 18,341 children aged 7–11 in 98 government primary schools; 42.9 per cent had some reading difficulty and 25.9 per cent serious difficulty (abstract only; no recent national results found).",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-11-29",
+    "level": "Full page opened"
+   }
   }
  ],
  "gaps": [
@@ -1443,12 +1500,6 @@
    "checked_on": "2026-11-27"
   },
   {
-   "country": "BRB",
-   "category": "assessment",
-   "note": "No published national literacy assessment results found.",
-   "checked_on": "2026-11-27"
-  },
-  {
    "country": "DMA",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found.",
@@ -1463,19 +1514,13 @@
   {
    "country": "GUY",
    "category": "ministry",
-   "note": "No recent education statistical digest found online.",
-   "checked_on": "2026-11-27"
+   "note": "Only 2003–2005 ministry digests found (UWI library repository); literacy content not confirmed. No recent digest online.",
+   "checked_on": "2026-11-29"
   },
   {
    "country": "HTI",
    "category": "assessment",
    "note": "No published national literacy assessment results found online.",
-   "checked_on": "2026-11-27"
-  },
-  {
-   "country": "JAM",
-   "category": "ministry",
-   "note": "Ministry education statistics not yet linked; Grade 4 results are via STATIN.",
    "checked_on": "2026-11-27"
   },
   {
@@ -1488,24 +1533,18 @@
    "country": "MSR",
    "category": "survey",
    "note": "A 2020 MICS was planned; no published results found.",
-   "checked_on": "2026-11-27"
+   "checked_on": "2026-11-29"
   },
   {
    "country": "SUR",
    "category": "ministry",
    "note": "No ministry education statistics digest found online.",
-   "checked_on": "2026-11-27"
+   "checked_on": "2026-11-29"
   },
   {
    "country": "SUR",
    "category": "assessment",
    "note": "No published national literacy assessment results found.",
-   "checked_on": "2026-11-27"
-  },
-  {
-   "country": "TTO",
-   "category": "ministry",
-   "note": "No recent education statistical digest found online.",
    "checked_on": "2026-11-27"
   },
   {
@@ -1518,7 +1557,7 @@
    "country": "MSR",
    "category": "database",
    "note": "Montserrat is not in the World Bank series and no UNICEF Data country page was found.",
-   "checked_on": "2026-11-27"
+   "checked_on": "2026-11-29"
   }
  ]
 }
