@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-11-29",
-  "updated": "2026-11-29T18:44:47.021Z",
+  "edition": "2026-11-30",
+  "updated": "2026-11-30T10:48:10.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,11 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "points": [
-   "School libraries in the OECS: the Antiguan Trumpet reports a new phase of a Sandals Foundation and Hands Across the Sea project stocking libraries at five Antiguan schools, which it says reach 1,192 students.",
-   "Philanthropic and private-sector partners continue to carry much of the region's reading-materials work, from Antigua's school libraries to the hotel-backed WestEd programme heading to Trelawny, Jamaica, in January 2027.",
-   "Little else new this week: searches across Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, CXC and the multilateral agencies surfaced no further verifiable literacy releases dated in the last seven days.",
+   "Jamaica: at the Montego Bay launch of the WestEd literacy and numeracy intervention, National Literacy Coordinator Dr Andre Hill argued that literacy debates should also scrutinise people who misuse reading skills for crime, not only the education ministry (The Gleaner).",
+   "OECS: nine member states are midway through a regional programme with IIEP-UNESCO, the UNESCO Institute for Statistics and UNICEF to strengthen education data, with country deliverables due 7 December and a ministers' meeting set for February 2027. Better planning data is a precondition for tracking literacy gains in the Eastern Caribbean.",
+   "Global: UNESCO reports a new UN General Assembly literacy resolution adopted on 10 November, citing 739 million adults without basic literacy in 2024 and global youth literacy rising from 91 to 93 per cent since 2015, a frame for regional reporting ahead of the 2030 SDG deadline.",
+   "Searches across Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname and CXC found no further verifiable literacy releases dated in the last seven days.",
    "Data watch: this run could not reach the World Bank API, so the dashboard still reflects the series last updated on 11 November 2026."
   ]
  },
@@ -35,6 +36,39 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-11-30-gleaner-hill",
+   "date": "2026-11-30",
+   "title": "Media challenged to call out criminals who abuse literacy skills",
+   "source": "The Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261130/media-challenged-call-out-criminals-who-abuse-literacy-skills",
+   "country": "JAM",
+   "topic": "Literacy policy",
+   "type": "news",
+   "summary": "Speaking at the Montego Bay launch of the WestEd Educational Centre's literacy and numeracy intervention programme, National Literacy Coordinator Dr Andre Hill urged the media to scrutinise people who misuse their literacy for crimes such as lottery scamming, not only the education ministry."
+  },
+  {
+   "id": "n-2026-11-27-oecs-data",
+   "date": "2026-11-27",
+   "title": "OECS Launches Regional Programme to Strengthen Education Data, with IIEP, UIS and UNICEF",
+   "source": "OECS",
+   "url": "https://pressroom.oecs.int/oecs-launches-regional-programme-to-strengthen-education-data-with-iiep-uis-and-unicef-nngbtj",
+   "country": "REGIONAL",
+   "topic": "Education data",
+   "type": "official",
+   "summary": "Education planners and statisticians from nine OECS member states completed a workshop in Barbados under a two-month programme run by the OECS Commission with IIEP-UNESCO, the UNESCO Institute for Statistics and UNICEF. Country deliverables are due in December, ahead of a ministers' meeting in February 2027."
+  },
+  {
+   "id": "n-2026-11-26-unesco-unga",
+   "date": "2026-11-26",
+   "title": "New UN resolution calls for intensified action on literacy",
+   "source": "UNESCO",
+   "url": "https://www.unesco.org/en/articles/new-un-resolution-calls-intensified-action-literacy",
+   "country": "REGIONAL",
+   "topic": "Global literacy policy",
+   "type": "official",
+   "summary": "UNESCO reports that the UN General Assembly adopted a literacy resolution at its 81st session on 10 November 2026. Citing the Secretary-General's report, it says 739 million adults lacked basic literacy skills in 2024 and global youth literacy rose from 91 to 93 per cent between 2015 and 2024."
+  },
   {
    "id": "n-2026-11-25-trumpet-antigua",
    "date": "2026-11-25",
