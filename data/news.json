@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-11-30",
-  "updated": "2026-11-30T10:48:10.000Z",
+  "updated": "2026-11-30T23:27:40.949Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -36,6 +36,72 @@
   }
  ],
  "items": [
+  {
+   "id": "h-ZXN0LW5vdi0yOS0yMDI2LTIv",
+   "date": "2026-11-29",
+   "title": "COMMUNITY DIGEST : Nov . 29 , 2026",
+   "source": "citizensvoice.com",
+   "url": "https://www.citizensvoice.com/2026/11/29/community-digest-nov-29-2026-2/",
+   "country": "REGIONAL",
+   "topic": "Literacy",
+   "type": "headline",
+   "summary": ""
+  },
+  {
+   "id": "h-ZWNobmljYWwtdHJhaW5pbmcv",
+   "date": "2026-11-29",
+   "title": "Agro - processing startups receive entrepreneurship and technical training",
+   "source": "amandala.com.bz",
+   "url": "https://amandala.com.bz/news/agro-processing-startups-receive-entrepreneurship-and-technical-training/",
+   "country": "REGIONAL",
+   "topic": "Literacy",
+   "type": "headline",
+   "summary": ""
+  },
+  {
+   "id": "h-9MjAyNjExMjQxNDU0MTMxNjU",
+   "date": "2026-11-29",
+   "title": "An AI campus is not proof of quality higher education",
+   "source": "universityworldnews.com",
+   "url": "https://www.universityworldnews.com/post.php?story=20261124145413165",
+   "country": "REGIONAL",
+   "topic": "Literacy",
+   "type": "headline",
+   "summary": ""
+  },
+  {
+   "id": "h-0YS1iYXJiYXJhLWNvdW50eS8",
+   "date": "2026-11-28",
+   "title": "From Knowledge to Action : Rooted Food is Medicine Programs Build Confidence for Better Health Across Santa Barbara County",
+   "source": "independent.com",
+   "url": "https://www.independent.com/2026/11/28/from-knowledge-to-action-rooteds-food-is-medicine-programs-build-confidence-for-better-health-across-santa-barbara-county/",
+   "country": "REGIONAL",
+   "topic": "Literacy",
+   "type": "headline",
+   "summary": ""
+  },
+  {
+   "id": "h-ZXN0LW5vdi0yOC0yMDI2LTIv",
+   "date": "2026-11-28",
+   "title": "COMMUNITY DIGEST : Nov . 28 , 2026",
+   "source": "citizensvoice.com",
+   "url": "https://www.citizensvoice.com/2026/11/28/community-digest-nov-28-2026-2/",
+   "country": "REGIONAL",
+   "topic": "Literacy",
+   "type": "headline",
+   "summary": ""
+  },
+  {
+   "id": "h-RhLWNlbnRyZS1wcm9wb3NhbA",
+   "date": "2026-11-28",
+   "title": "Portmore church leaders push back against AI data centre proposal",
+   "source": "jamaica-gleaner.com",
+   "url": "https://jamaica-gleaner.com/article/news/20261128/portmore-church-leaders-push-back-against-ai-data-centre-proposal",
+   "country": "REGIONAL",
+   "topic": "Literacy",
+   "type": "headline",
+   "summary": ""
+  },
   {
    "id": "n-2026-11-30-gleaner-hill",
    "date": "2026-11-30",
