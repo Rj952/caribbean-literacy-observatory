@@ -16,7 +16,7 @@
    "survey",
    "database"
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "procedure": "docs/COVERAGE-AUDIT.md"
  },
  "records": [
@@ -1478,6 +1478,63 @@
     "checked_on": "2026-11-29",
     "level": "Full page opened"
    }
+  },
+  {
+   "id": "vct-cpa-2007-2008",
+   "countries": [
+    "VCT"
+   ],
+   "categories": [
+    "survey"
+   ],
+   "title": "St Vincent and the Grenadines Country Poverty Assessment 2007/2008: Living Conditions in a Caribbean Small Island Developing State, Volume 1",
+   "publisher": "Government of St Vincent and the Grenadines (prepared by Kairi Consultants Limited; Statistical Office copy)",
+   "url": "https://stats.gov.vc/wp-content/uploads/2019/03/Country-Poverty-Assessment-Report-Volume-1-2007-to-2008.pdf",
+   "year": 2008,
+   "literacy": "Survey of Living Conditions 2007/08; the education chapter includes Table 8.2, literacy level of persons aged 15 and over by age group and consumption quintile.",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-01",
+    "level": "Full page opened"
+   }
+  },
+  {
+   "id": "dma-cpa-2008-2009",
+   "countries": [
+    "DMA"
+   ],
+   "categories": [
+    "survey"
+   ],
+   "title": "Country Poverty Assessment Dominica 2008/09, Volume 1: Main Report",
+   "publisher": "Government of the Commonwealth of Dominica with the Caribbean Development Bank (prepared by Kairi Consultants Limited)",
+   "url": "https://www.dominica.gov.dm/images/docs/govt_pubs/dominica_cpa_2009_main_report_final.pdf",
+   "year": 2009,
+   "literacy": "Survey of Living Conditions 2008/09; the education chapter has a literacy section with Table 8.1, persons who cannot read and write by age and consumption quintile.",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-01",
+    "level": "Full page opened"
+   }
+  },
+  {
+   "id": "hti-egra-2010",
+   "countries": [
+    "HTI"
+   ],
+   "categories": [
+    "assessment"
+   ],
+   "title": "Haiti: Early Grade Reading Assessment, Report for the Ministry of Education and the World Bank – Results in French and Creole",
+   "publisher": "RTI International for the Ministry of Education and the World Bank (catalogue record)",
+   "url": "https://www.rti.org/publication/haiti-early-grade-reading-assessment-report-ministry-education-and-world-bank-results-french-and",
+   "year": 2010,
+   "literacy": "Early grade reading assessment in French and Creole carried out for Haiti's Ministry of Education; the page is a catalogue record and the full report is available on request (sample and results not shown on the page).",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-01",
+    "level": "Full page opened"
+   }
   }
  ],
  "gaps": [
@@ -1497,31 +1554,19 @@
    "country": "BRB",
    "category": "ministry",
    "note": "No recent education statistical digest found online.",
-   "checked_on": "2026-11-27"
-  },
-  {
-   "country": "DMA",
-   "category": "survey",
-   "note": "No MICS or DHS survey with literacy found.",
-   "checked_on": "2026-11-27"
+   "checked_on": "2026-12-01"
   },
   {
    "country": "GRD",
    "category": "survey",
-   "note": "No MICS or DHS survey with literacy found.",
-   "checked_on": "2026-11-27"
+   "note": "Survey of Living Conditions and Household Budget Survey 2018/19 exists; the World Bank report on it (2021) holds no literacy data. No MICS or DHS found.",
+   "checked_on": "2026-12-01"
   },
   {
    "country": "GUY",
    "category": "ministry",
    "note": "Only 2003–2005 ministry digests found (UWI library repository); literacy content not confirmed. No recent digest online.",
    "checked_on": "2026-11-29"
-  },
-  {
-   "country": "HTI",
-   "category": "assessment",
-   "note": "No published national literacy assessment results found online.",
-   "checked_on": "2026-11-27"
   },
   {
    "country": "KNA",
@@ -1544,14 +1589,8 @@
   {
    "country": "SUR",
    "category": "assessment",
-   "note": "No published national literacy assessment results found.",
-   "checked_on": "2026-11-27"
-  },
-  {
-   "country": "VCT",
-   "category": "survey",
-   "note": "No MICS or DHS survey with literacy found.",
-   "checked_on": "2026-11-27"
+   "note": "No national literacy assessment results found. A UNICEF press release (March 2024) cites MICS 2018 foundational reading data only.",
+   "checked_on": "2026-12-01"
   },
   {
    "country": "MSR",
