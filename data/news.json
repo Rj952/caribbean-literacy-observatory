@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-12-02",
-  "updated": "2026-12-02T08:05:21.568Z",
+  "updated": "2026-12-02T10:46:02Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -10,17 +10,17 @@
  },
  "briefing": {
   "date": "2026-12-02",
-  "automated": true,
   "points": [
-   "Automated digest: 12 literacy-related stories and releases from the past seven days are listed below; most coverage: regional (8), JAM (2), TTO (1), ATG (1).",
-   "0 new headline(s) were found in today's check.",
-   "A written briefing will replace this digest when the Observatory reviews today's news."
+   "St Vincent and the Grenadines has set a national 'Big Push' target: pupils without learning disabilities should read, write and perform at or near Grade 6 level by the end of primary school. Commentators are asking for the underlying assessment data to be made public.",
+   "In Jamaica, school-level work continues in hurricane-affected western parishes: a Westmoreland primary school ran a literacy fair with neighbouring schools, following last week's news that the WestEd literacy and numeracy intervention will extend to Trelawny in January 2027.",
+   "Regional education data capacity is a live theme: OECS member states owe country deliverables this month under the programme run with IIEP-UNESCO, the UNESCO Institute for Statistics and UNICEF, ahead of a ministers' meeting in February 2027.",
+   "No new literacy statistics were released this week. A check of the World Bank's youth and adult literacy series today found no change since the 11 November 2026 update, and most Caribbean values remain years old."
   ]
  },
  "data_watch": [
   {
    "label": "World Bank WDI literacy series",
-   "detail": "Last updated 11 November 2026 (API header). Checked by the Observatory on 27 November 2026.",
+   "detail": "Last updated 11 November 2026 (API header). Checked by the Observatory on 2 December 2026; no values changed.",
    "url": "https://data.worldbank.org/indicator/SE.ADT.1524.LT.ZS"
   },
   {
@@ -35,6 +35,39 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-02-gleaner-beaufort",
+   "date": "2026-12-02",
+   "title": "Beaufort Primary's literacy fair ignites flame for reading",
+   "source": "The Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261202/beaufort-primarys-literacy-fair-ignites-flame-reading",
+   "country": "JAM",
+   "topic": "Foundational literacy",
+   "type": "news",
+   "summary": "Beaufort Primary in Westmoreland hosted a literacy fair with pupils from three neighbouring schools, featuring spelling, comprehension and dress-up activities. The principal said the aim was to make reading enjoyable, while the school tackles uneven reading levels and limited access to books at home through interventions."
+  },
+  {
+   "id": "n-2026-11-28-iwn-bigpush",
+   "date": "2026-11-28",
+   "title": "Jackson announces 'Big Push' so every child reads at grade level by Grade 6",
+   "source": "iWitness News",
+   "url": "https://www.iwnsvg.com/2026/11/28/jackson-announces-big-push-so-every-child-reads-at-grade-level-by-grade-6/",
+   "country": "VCT",
+   "topic": "Literacy policy",
+   "type": "news",
+   "summary": "In a statement to Parliament on 24 November, St Vincent and the Grenadines Education Minister Phillip Jackson announced a 'Big Push' for pupils without learning disabilities to read, write and perform at or near Grade 6 level by the end of primary school. He also pledged state-paid CSEC entries for up to nine subjects from June 2027."
+  },
+  {
+   "id": "n-2026-11-28-caribdirect-bigpush",
+   "date": "2026-11-28",
+   "title": "Big Push: St Vincent Targets Grade-Six Reading for All",
+   "source": "CaribDirect",
+   "url": "https://caribdirect.com/phillip-jackson-big-push-literacy-st-vincent/",
+   "country": "VCT",
+   "topic": "Literacy policy",
+   "type": "opinion",
+   "summary": "A commentary welcomes the minister's focus on ensuring children leave primary school able to read, but argues that the assessment data behind his claim that pupils were being promoted without basic skills should be published."
+  },
   {
    "id": "n-2026-11-30-cnc3-sea",
    "date": "2026-11-30",
