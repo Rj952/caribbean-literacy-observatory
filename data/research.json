@@ -114,6 +114,66 @@
     "checked_on": "2026-11-27",
     "note": "Checked against the publicly accessible source"
    }
+  },
+  {
+   "id": "capri-2025-education-report-card",
+   "title": "Education Report Card 2025: Assessing the Present, Guiding the Future",
+   "country": "JAM",
+   "domain": "Literacy policy",
+   "level": "Multiple",
+   "year": 2025,
+   "methodology": "Report card grading Jamaica's education system on eight dimensions, drawing on national assessments (JSRA, PEP, CSEC), PISA 2022 and administrative data",
+   "framework": "Inter-American Dialogue education report card method",
+   "findings": "Grades learning outcomes D. Reports improved literacy at the early levels but declining PEP Language Arts results from 2022 to 2024, with many students leaving primary school without the expected literacy competencies; CSEC English Language pass rates rose to 85 per cent in 2025.",
+   "indicators": "PEP Language Arts; CSEC English Language pass rate; PISA 2022 reading proficiency by school location",
+   "limitations": "PEP Language Arts results are not broken out by grade; no Grade 4 Literacy Test figures.",
+   "citation": "Caribbean Policy Research Institute and Postgraduate Centre for Research & Intelligence (2025). Education report card 2025: Assessing the present, guiding the future (Report R2504). Inter-American Dialogue.",
+   "url": "https://www.capricaribbean.org/sites/default/files/documents/education-report-card-2025-1.pdf",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-02",
+    "note": "Opened the CAPRI copy and confirmed title and literacy content (first half of the document read)"
+   }
+  },
+  {
+   "id": "capri-2026-room-for-improvement",
+   "title": "Room for Improvement: The Gap Between Public Spending and Child Outcomes in Jamaica",
+   "country": "JAM",
+   "domain": "Reading proficiency",
+   "level": "Primary",
+   "year": 2026,
+   "methodology": "Analysis of public spending on children against child outcome indicators, using MICS 2022 and other published data; commissioned by UNICEF Jamaica",
+   "framework": "",
+   "findings": "Reports foundational literacy of 62 per cent and numeracy of 50 per cent among children aged 7\u201314 (MICS 2022), with gaps of 36 and 34 percentage points between the richest and poorest households.",
+   "indicators": "Foundational reading skills, ages 7\u201314 (MICS 2022); learning-adjusted years of schooling",
+   "limitations": "Literacy figures are secondary, taken from MICS 2022; the report's focus is public spending.",
+   "citation": "Caribbean Policy Research Institute (2026). Room for improvement: The gap between public spending and child outcomes in Jamaica (Report R2604). CAPRI; UNICEF Jamaica.",
+   "url": "https://www.capricaribbean.org/sites/default/files/documents/reportroomforimprovement.pdf",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-02",
+    "note": "Opened the CAPRI copy and confirmed title and literacy figures"
+   }
+  },
+  {
+   "id": "capri-2021-time-out-covid-education",
+   "title": "Time Out: The Impact of COVID-19 on Education",
+   "country": "JAM",
+   "domain": "Literacy pedagogy",
+   "level": "Multiple",
+   "year": 2021,
+   "methodology": "Mainly qualitative: stakeholder views from teachers, principals, students, parents and policymakers, evidence from earlier school closures, and other COVID-19 studies",
+   "framework": "",
+   "findings": "Finds a significant learning deficit from remote schooling, with teachers reporting children and parents who cannot read; notes limited device and internet access and a dip in 2021 PEP performance.",
+   "indicators": "Device and internet access; PEP 2021 mean score",
+   "limitations": "No Jamaica-specific literacy measure; reading-loss figures cited come from a United States study.",
+   "citation": "Sewell, S. (2021). Time out: The impact of COVID-19 on education (Report R2110). Caribbean Policy Research Institute.",
+   "url": "https://capricaribbean.org/sites/default/files/documents/timeouttheimpactofcovidoneducation.pdf",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-02",
+    "note": "Opened the CAPRI copy and confirmed title and content (first half read)"
+   }
   }
  ]
 }

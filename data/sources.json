@@ -168,6 +168,39 @@
     "Research trends"
    ],
    "notes": ""
+  },
+  {
+   "id": "unicef-mics",
+   "name": "Multiple Indicator Cluster Surveys (MICS)",
+   "publisher": "UNICEF with national statistics offices",
+   "url": "https://mics.unicef.org/about",
+   "api": "",
+   "access": "Published survey reports and snapshots",
+   "licence": "To confirm",
+   "licence_status": "to-verify",
+   "coverage": "Household surveys for Barbados, Belize, Guyana, Jamaica, Saint Lucia, Suriname and Trinidad and Tobago, listed under country sources",
+   "audit": "ingested",
+   "indicators": [
+    "Foundational literacy",
+    "Youth literacy (women and men)"
+   ],
+   "notes": "Each country's MICS report is listed in the country sources with what literacy data it holds. Survey microdata that require registration fall outside the public-data rule."
+  },
+  {
+   "id": "capri",
+   "name": "Caribbean Policy Research Institute (CAPRI)",
+   "publisher": "CAPRI, Kingston, Jamaica",
+   "url": "https://capricaribbean.org/publications/reports",
+   "api": "",
+   "access": "Published policy research reports",
+   "licence": "To confirm",
+   "licence_status": "to-verify",
+   "coverage": "Caribbean policy research, including Jamaican education reports",
+   "audit": "ingested",
+   "indicators": [
+    "Literacy outcomes (secondary analysis)"
+   ],
+   "notes": "Reports analyse published data such as PEP, CSEC, PISA and MICS; CAPRI's education reports are listed in the research repository. Figures are traced back to the original source before use."
   }
  ]
 }

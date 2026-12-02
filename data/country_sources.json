@@ -1535,6 +1535,25 @@
     "checked_on": "2026-12-01",
     "level": "Full page opened"
    }
+  },
+  {
+   "id": "guy-mics-2019-2020-report",
+   "countries": [
+    "GUY"
+   ],
+   "categories": [
+    "survey"
+   ],
+   "title": "Guyana Multiple Indicator Cluster Survey 2019–2020: Survey Findings Report",
+   "publisher": "Bureau of Statistics, Guyana, with UNICEF",
+   "url": "https://statisticsguyana.gov.gy/wp-content/uploads/2019/10/Final_Guyana_MICS6.pdf",
+   "year": 2023,
+   "literacy": "Household survey reporting the literacy rate of 15–24-year-olds (92.0 per cent of women and 90.2 per cent of men able to read a short simple statement), with a chapter on learning.",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-02",
+    "level": "Full page opened"
+   }
   }
  ],
  "gaps": [
