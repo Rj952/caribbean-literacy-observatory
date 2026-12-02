@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-01",
-  "updated": "2026-12-01T10:47:48.739Z",
+  "edition": "2026-12-02",
+  "updated": "2026-12-02T08:05:21.568Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,13 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
+  "automated": true,
   "points": [
-   "Barbados: the Ministry of Education Transformation used Literacy Week at Ellerton Primary School to press for early, home-and-school reading habits, part of a steady run of school-level literacy activity reported this term (Barbados Today).",
-   "Trinidad and Tobago: a Guardian Media editorial on the 2026 SEA results reports ministry figures showing more top scorers than in 2025 and gains at most previously underperforming schools; English language arts is one of the tested subjects, so the results are a partial signal for primary literacy.",
-   "Jamaica: last week's expansion of the WestEd literacy and numeracy intervention to Trelawny and the National Literacy Coordinator's remarks remain the main policy items; no new national literacy data was published in the past seven days.",
-   "Regional and global: OECS country deliverables in the IIEP-UNESCO/UIS/UNICEF education-data programme fall due on 7 December; searches of CXC, CARICOM, Guyana, Belize, the Bahamas, Haiti and Suriname found no further verifiable literacy releases this week.",
-   "Data watch: the World Bank API could not be reached again on this run, so the dashboard still reflects the series last updated on 11 November 2026."
+   "Automated digest: 12 literacy-related stories and releases from the past seven days are listed below; most coverage: regional (8), JAM (2), TTO (1), ATG (1).",
+   "0 new headline(s) were found in today's check.",
+   "A written briefing will replace this digest when the Observatory reviews today's news."
   ]
  },
  "data_watch": [
