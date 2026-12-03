@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-02",
-  "updated": "2026-12-02T10:46:02Z",
+  "edition": "2026-12-03",
+  "updated": "2026-12-03T10:49:27Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,13 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "points": [
-   "St Vincent and the Grenadines has set a national 'Big Push' target: pupils without learning disabilities should read, write and perform at or near Grade 6 level by the end of primary school. Commentators are asking for the underlying assessment data to be made public.",
-   "In Jamaica, school-level work continues in hurricane-affected western parishes: a Westmoreland primary school ran a literacy fair with neighbouring schools, following last week's news that the WestEd literacy and numeracy intervention will extend to Trelawny in January 2027.",
-   "Regional education data capacity is a live theme: OECS member states owe country deliverables this month under the programme run with IIEP-UNESCO, the UNESCO Institute for Statistics and UNICEF, ahead of a ministers' meeting in February 2027.",
-   "No new literacy statistics were released this week. A check of the World Bank's youth and adult literacy series today found no change since the 11 November 2026 update, and most Caribbean values remain years old."
+   "Suriname is working towards a national reading policy: the education ministry and Belgium's Thomas More University are planning a follow-up to the Lees Kracht project, with the minister asking that it address children who learn in Dutch as a second language.",
+   "St Vincent and the Grenadines' 'Big Push' target, that pupils without learning disabilities read at or near Grade 6 level by the end of primary school, remains the region's most concrete new literacy goal; the assessment data behind it have not yet been published.",
+   "In Jamaica, attention stays on hurricane-affected western parishes, where school literacy events continue and the WestEd literacy and numeracy intervention is due to reach Trelawny in January 2027.",
+   "OECS member states' country deliverables under the regional education-data programme with IIEP-UNESCO, the UNESCO Institute for Statistics and UNICEF fall due this month.",
+   "No new Caribbean literacy statistics were found this week. Today's scheduled World Bank check could not be completed, so the data watch still reflects the 2 December check."
   ]
  },
  "data_watch": [
@@ -35,6 +36,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-11-16-govsr-leeskracht",
+   "date": "2026-11-16",
+   "title": "Thomas More University en MinOWC werken aan versterking van lees- en taalvaardigheden in Suriname",
+   "source": "Government of Suriname",
+   "url": "https://gov.sr/thomas-more-university-en-minowc-werken-aan-versterking-van-lees-en-taalvaardigheden-in-suriname/",
+   "country": "SUR",
+   "topic": "Reading policy",
+   "type": "official",
+   "summary": "Suriname's education ministry met Belgium's Thomas More University to plan a follow-up to the Lees Kracht reading project, aiming at a national reading policy. The minister asked that it address multilingualism, including interior children for whom Dutch is a second language."
+  },
   {
    "id": "n-2026-12-02-gleaner-beaufort",
    "date": "2026-12-02",
