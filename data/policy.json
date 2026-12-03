@@ -512,6 +512,21 @@
     "checked_on": "2026-11-27",
     "note": "Link opened and title confirmed against the publicly accessible copy"
    }
+  },
+  {
+   "id": "grd-grenada-rising-literacy-policy",
+   "title": "Grenada RISING: National Literacy Policy (policy structure)",
+   "country": "GRD",
+   "year": null,
+   "type": "Literacy policy",
+   "url": "https://grenadarising.org/programme-structure/",
+   "publisher": "Ministry of Education, Youth, Sports and Culture, Grenada (with SUMMA and partners)",
+   "summary": "Grenada's national literacy policy for Kindergarten to Grade 4: foundational literacy in K–2 and remedial literacy (Teaching at the Right Level) in Grades 3–4, with coaching, family engagement and regular formative reading assessment. Pilot implementation began in eight state schools in August 2026; the policy is set out on the initiative's website, not as a downloadable document.",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-03",
+    "note": "Link opened and title confirmed against the publicly accessible copy"
+   }
   }
  ]
 }

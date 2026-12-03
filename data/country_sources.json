@@ -16,7 +16,7 @@
    "survey",
    "database"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "procedure": "docs/COVERAGE-AUDIT.md"
  },
  "records": [
@@ -796,22 +796,22 @@
    }
   },
   {
-   "id": "sur-statistical-yearbook-2017",
+   "id": "sur-statistical-yearbook-2020-2022",
    "countries": [
     "SUR"
    ],
    "categories": [
     "statistics"
    ],
-   "title": "Statistisch Jaarboek / Statistical Yearbook 2017–2018",
+   "title": "Statistisch Jaarboek / Statistical Yearbook 2020/2021/2022 Suriname",
    "publisher": "Algemeen Bureau voor de Statistiek",
-   "url": "https://statistics-suriname.org/wp-content/uploads/2020/02/Statistisch-Jaarboek-2017-2018.pdf",
-   "year": 2020,
-   "literacy": "Bilingual yearbook including education statistics.",
+   "url": "https://statistics-suriname.org/wp-content/uploads/2024/01/Statistisch-Jaarboek-Statistical-Yearbook-2020-2021-2022-dec-2023.pdf",
+   "year": 2023,
+   "literacy": "Bilingual yearbook whose education chapter covers primary (G.L.O.) pupils and repeaters by grade and the G.L.O.-6 end-of-primary examination results by district for 2019/2020; it has no literacy rate table.",
    "review": {
     "status": "approved",
-    "checked_on": "2026-11-27",
-    "level": "Listed by search; live check by link test"
+    "checked_on": "2026-12-03",
+    "level": "Full page opened"
    }
   },
   {
@@ -1560,14 +1560,14 @@
   {
    "country": "ATG",
    "category": "survey",
-   "note": "No MICS or DHS survey with literacy found.",
-   "checked_on": "2026-11-27"
+   "note": "No MICS or DHS survey with literacy found. The Survey of Living Conditions and Household Budgets 2005–2006 (IHSN catalogue) asks about textbooks and examinations passed, but no literacy question was found.",
+   "checked_on": "2026-12-03"
   },
   {
    "country": "BHS",
    "category": "survey",
-   "note": "No MICS or DHS survey with literacy found.",
-   "checked_on": "2026-11-27"
+   "note": "No MICS or DHS survey with literacy found. The Bahamas Living Conditions Survey 2001 (Department of Statistics, 2004) was opened: its education chapter covers enrolment and qualifications, not literacy.",
+   "checked_on": "2026-12-03"
   },
   {
    "country": "BRB",
@@ -1584,26 +1584,26 @@
   {
    "country": "GUY",
    "category": "ministry",
-   "note": "Only 2003–2005 ministry digests found (UWI library repository); literacy content not confirmed. No recent digest online.",
-   "checked_on": "2026-11-29"
+   "note": "Only 2003–2005 ministry digests found (UWI library repository); literacy content not confirmed. No recent digest online; an OpenEMIS school census record (2019) has no file available.",
+   "checked_on": "2026-12-03"
   },
   {
    "country": "KNA",
    "category": "survey",
-   "note": "No MICS or DHS survey with literacy found.",
-   "checked_on": "2026-11-27"
+   "note": "No MICS or DHS survey with literacy found. Government news reported preparations for a Country Poverty Assessment in 2018, but no published report with literacy data was found online.",
+   "checked_on": "2026-12-03"
   },
   {
    "country": "MSR",
    "category": "survey",
-   "note": "A 2020 MICS was planned; no published results found.",
-   "checked_on": "2026-11-29"
+   "note": "A 2020 MICS was planned; no published results found. The Country Poverty Assessment (2012) supplementary volume was opened and holds no literacy data; a 2025 Household Budgetary Survey–Survey of Living Conditions has been launched, with no results yet.",
+   "checked_on": "2026-12-03"
   },
   {
    "country": "SUR",
    "category": "ministry",
-   "note": "No ministry education statistics digest found online.",
-   "checked_on": "2026-11-29"
+   "note": "No ministry education statistics digest found online. The General Bureau of Statistics yearbook (2020/2021/2022) carries the main education tables.",
+   "checked_on": "2026-12-03"
   },
   {
    "country": "SUR",
@@ -1614,8 +1614,8 @@
   {
    "country": "MSR",
    "category": "database",
-   "note": "Montserrat is not in the World Bank series and no UNICEF Data country page was found.",
-   "checked_on": "2026-11-29"
+   "note": "Montserrat is not in the World Bank series. A UNICEF Data country page for Montserrat exists (found by search) but could not be opened to confirm any literacy or learning indicators.",
+   "checked_on": "2026-12-03"
   }
  ]
 }
