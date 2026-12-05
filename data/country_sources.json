@@ -16,7 +16,7 @@
    "survey",
    "database"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-05",
   "procedure": "docs/COVERAGE-AUDIT.md"
  },
  "records": [
@@ -1561,37 +1561,37 @@
    "country": "ATG",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. The Survey of Living Conditions and Household Budgets 2005–2006 (IHSN catalogue) asks about textbooks and examinations passed, but no literacy question was found.",
-   "checked_on": "2026-12-03"
+   "checked_on": "2026-12-05"
   },
   {
    "country": "BHS",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. The Bahamas Living Conditions Survey 2001 (Department of Statistics, 2004) was opened: its education chapter covers enrolment and qualifications, not literacy.",
-   "checked_on": "2026-12-03"
+   "checked_on": "2026-12-05"
   },
   {
    "country": "BRB",
    "category": "ministry",
-   "note": "No recent education statistical digest found online.",
-   "checked_on": "2026-12-01"
+   "note": "No recent education statistical digest found online. The CARICOM Secretariat library catalogues a Digest of Education Statistics 1995–1999 (Ministry of Education, 2002) with no online copy. The Ministry reported National Literacy Programme reading results in April 2026 through the press only.",
+   "checked_on": "2026-12-05"
   },
   {
    "country": "GRD",
    "category": "survey",
-   "note": "Survey of Living Conditions and Household Budget Survey 2018/19 exists; the World Bank report on it (2021) holds no literacy data. No MICS or DHS found.",
-   "checked_on": "2026-12-01"
+   "note": "Survey of Living Conditions and Household Budget Survey 2018/19 exists; the World Bank reports on it (2021 poverty update; 2022 fiscal incidence study) cover enrolment and attendance but hold no literacy data. No MICS or DHS found.",
+   "checked_on": "2026-12-05"
   },
   {
    "country": "GUY",
    "category": "ministry",
    "note": "Only 2003–2005 ministry digests found (UWI library repository); literacy content not confirmed. No recent digest online; an OpenEMIS school census record (2019) has no file available.",
-   "checked_on": "2026-12-03"
+   "checked_on": "2026-12-05"
   },
   {
    "country": "KNA",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. Government news reported preparations for a Country Poverty Assessment in 2018, but no published report with literacy data was found online.",
-   "checked_on": "2026-12-03"
+   "checked_on": "2026-12-05"
   },
   {
    "country": "MSR",
@@ -1608,8 +1608,8 @@
   {
    "country": "SUR",
    "category": "assessment",
-   "note": "No national literacy assessment results found. A UNICEF press release (March 2024) cites MICS 2018 foundational reading data only.",
-   "checked_on": "2026-12-01"
+   "note": "No national literacy assessment results found. A UNICEF press release (March 2024) cites MICS 2018 foundational reading data only; the ministry annual report 2025 (gov.sr) could not be opened.",
+   "checked_on": "2026-12-05"
   },
   {
    "country": "MSR",
