@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-04",
-  "updated": "2026-12-04T19:15:13.222Z",
+  "edition": "2026-12-05",
+  "updated": "2026-12-05T10:48:45.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,11 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "points": [
-   "In Antigua, Urlings Primary opened a literacy lounge funded by the Sandals Foundation, adding to recent school-level reading projects on the island; its programme begins by assessing each pupil's reading level before guided reading and phonics work.",
-   "St Vincent and the Grenadines' 'Big Push' goal, that pupils without learning disabilities read at or near Grade 6 level by the end of primary school, remains the clearest new national literacy target; the assessment data behind it are still unpublished.",
-   "Suriname's planned follow-up to the Lees Kracht reading project with Belgium's Thomas More University, with attention to children learning in Dutch as a second language, is the main policy development to watch.",
-   "In Jamaica, the WestEd literacy and numeracy intervention is due to reach Trelawny in January 2027, and OECS states' deliverables under the regional education-data programme with IIEP-UNESCO, UIS and UNICEF fall due this month.",
+   "In Nevis, the Department of Education received a private donation of books for primary school libraries, a small addition to the run of school-level reading projects across the Eastern Caribbean this fortnight.",
+   "St Vincent and the Grenadines' 'Big Push' target, that pupils without learning disabilities read at or near Grade 6 level by the end of primary school, is still the main new national literacy commitment; the assessment data behind it have not been published.",
+   "Deadlines to watch: OECS states' deliverables under the regional education-data programme with IIEP-UNESCO, UIS and UNICEF fall due this month, and Jamaica's WestEd literacy and numeracy intervention is due to reach Trelawny in January 2027.",
    "No new Caribbean literacy statistics were found this week. Today's scheduled World Bank check could not be completed, so the data watch still reflects the 2 December check."
   ]
  },
@@ -36,6 +35,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-01-nevispages-books",
+   "date": "2026-12-01",
+   "title": "Sharing the Gift of Reading : Nevis Department of Education Receives Book Donation",
+   "source": "Nevis Pages",
+   "url": "https://www.nevispages.com/sharing-the-gift-of-reading-nevis-department-of-education-receives-book-donation/",
+   "country": "KNA",
+   "topic": "School libraries",
+   "type": "news",
+   "summary": "The Nevis Department of Education has thanked a private donor for books given to primary schools across the island, which it says will add to school library collections. The report gives no count of books or list of receiving schools."
+  },
   {
    "id": "n-2026-12-02-caribpulse-urlings",
    "date": "2026-12-02",
