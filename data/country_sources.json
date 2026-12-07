@@ -16,7 +16,7 @@
    "survey",
    "database"
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "procedure": "docs/COVERAGE-AUDIT.md"
  },
  "records": [
@@ -1561,13 +1561,13 @@
    "country": "ATG",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. The Survey of Living Conditions and Household Budgets 2005–2006 (IHSN catalogue) asks about textbooks and examinations passed, but no literacy question was found.",
-   "checked_on": "2026-12-05"
+   "checked_on": "2026-12-07"
   },
   {
    "country": "BHS",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. The Bahamas Living Conditions Survey 2001 (Department of Statistics, 2004) was opened: its education chapter covers enrolment and qualifications, not literacy.",
-   "checked_on": "2026-12-05"
+   "checked_on": "2026-12-07"
   },
   {
    "country": "BRB",
@@ -1579,7 +1579,7 @@
    "country": "GRD",
    "category": "survey",
    "note": "Survey of Living Conditions and Household Budget Survey 2018/19 exists; the World Bank reports on it (2021 poverty update; 2022 fiscal incidence study) cover enrolment and attendance but hold no literacy data. No MICS or DHS found.",
-   "checked_on": "2026-12-05"
+   "checked_on": "2026-12-07"
   },
   {
    "country": "GUY",
@@ -1591,31 +1591,31 @@
    "country": "KNA",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. Government news reported preparations for a Country Poverty Assessment in 2018, but no published report with literacy data was found online.",
-   "checked_on": "2026-12-05"
+   "checked_on": "2026-12-07"
   },
   {
    "country": "MSR",
    "category": "survey",
-   "note": "A 2020 MICS was planned; no published results found. The Country Poverty Assessment (2012) supplementary volume was opened and holds no literacy data; a 2025 Household Budgetary Survey–Survey of Living Conditions has been launched, with no results yet.",
-   "checked_on": "2026-12-03"
+   "note": "A 2020 MICS was planned; no published results found. The Country Poverty Assessment (2012) supplementary volume holds no literacy data; a 2025 Household Budgetary Survey–Survey of Living Conditions has been launched, with no results yet. The 'Household Survey 2022' on gov.ms was opened: it is a health (morbidity and risk factor) survey with no education or literacy data.",
+   "checked_on": "2026-12-07"
   },
   {
    "country": "SUR",
    "category": "ministry",
-   "note": "No ministry education statistics digest found online. The General Bureau of Statistics yearbook (2020/2021/2022) carries the main education tables.",
-   "checked_on": "2026-12-03"
+   "note": "No ministry education statistics digest with literacy data found online. The General Bureau of Statistics yearbook (2020/2021/2022) carries the main education tables. The Ministry of Education, Science and Culture annual report 2025 (gov.sr) was opened: it has school and pupil counts but no literacy data.",
+   "checked_on": "2026-12-07"
   },
   {
    "country": "SUR",
    "category": "assessment",
-   "note": "No national literacy assessment results found. A UNICEF press release (March 2024) cites MICS 2018 foundational reading data only; the ministry annual report 2025 (gov.sr) could not be opened.",
-   "checked_on": "2026-12-05"
+   "note": "No national literacy assessment results found. A UNICEF press release (March 2024) cites MICS 2018 foundational reading data only; the ministry annual report 2025 (gov.sr) was opened and names reading projects but gives no assessment results.",
+   "checked_on": "2026-12-07"
   },
   {
    "country": "MSR",
    "category": "database",
-   "note": "Montserrat is not in the World Bank series. A UNICEF Data country page for Montserrat exists (found by search) but could not be opened to confirm any literacy or learning indicators.",
-   "checked_on": "2026-12-03"
+   "note": "Montserrat is not in the World Bank series. The UNICEF Data country page for Montserrat could not be opened to confirm any literacy or learning indicators; the UNICEF Eastern Caribbean Montserrat country profile was opened and gives school enrolment only.",
+   "checked_on": "2026-12-07"
   }
  ]
 }
