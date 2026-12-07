@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-06",
-  "updated": "2026-12-06T18:45:26.156Z",
+  "edition": "2026-12-07",
+  "updated": "2026-12-07T10:48:44.590Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "points": [
-   "Searches of Caribbean and international sources for the past seven days found no new literacy stories beyond those already listed; the latest items remain school-level reading projects, such as Beaufort Primary's literacy fair in Jamaica and the Sandals Foundation-backed literacy lounge at Urlings Primary in Antigua.",
-   "St Vincent and the Grenadines' 'Big Push' commitment, that pupils without learning disabilities read at or near Grade 6 level by the end of primary school, is still the region's main new national literacy target; the assessment data behind it have not been published.",
-   "Deadlines to watch: OECS states' deliverables under the regional education-data programme with IIEP-UNESCO, UIS and UNICEF fall due this month, and Jamaica's WestEd literacy and numeracy intervention is due to reach Trelawny in January 2027.",
-   "No new Caribbean literacy statistics were published this week. The Observatory's automated World Bank check on 5 December found the series still dated 11 November 2026 with no value changes."
+   "Education ministers meeting in Montego Bay adopted a regional declaration on boys' education, convened by Jamaica's education ministry with UNESCO and the Caribbean Development Bank; UNESCO lists ten jurisdictions whose ministers endorsed it, including Jamaica, Antigua and Barbuda, The Bahamas, Suriname and St Vincent and the Grenadines.",
+   "The declaration's six priorities centre on data, early identification of at-risk boys, teachers and families rather than on reading itself, but UNESCO names stronger literacy and numeracy foundations as one way to keep boys engaged; signatories plan to carry the agenda to UNESCO's 2027 Global Education Meeting.",
+   "Results to watch this month: UNESCO said first ERCE 2025 results for Grade 3 and Grade 6 reading are due in December 2026. Of the 18 participating systems, Cuba and the Dominican Republic are the Caribbean ones; no CARICOM state takes part.",
+   "No new Caribbean literacy statistics were published this week. Today's scheduled World Bank check could not run, so the series is still recorded as last updated 11 November 2026 per the 5 December check."
   ]
  },
  "data_watch": [
@@ -35,6 +35,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-03-unesco-montego-bay-boys",
+   "date": "2026-12-03",
+   "title": "Seventeen Caribbean Countries Pledge to Advance Boys' Education at Landmark Conference in Jamaica",
+   "source": "UNESCO",
+   "url": "https://www.unesco.org/en/articles/seventeen-caribbean-countries-pledge-advance-boys-education-landmark-conference-jamaica",
+   "country": "REGIONAL",
+   "topic": "Boys' education",
+   "type": "official",
+   "summary": "UNESCO reports that the first regional conference on boys' education, held in Montego Bay from 30 November to 2 December, closed with a declaration setting six shared priorities, including earlier identification of disengaged boys. Stronger literacy and numeracy foundations were named as one route to re-engagement."
+  },
   {
    "id": "n-2026-12-01-nevispages-books",
    "date": "2026-12-01",
