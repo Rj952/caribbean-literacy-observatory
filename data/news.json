@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-07",
-  "updated": "2026-12-07T23:52:19.400Z",
+  "edition": "2026-12-08",
+  "updated": "2026-12-08T10:47:43.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,11 +9,11 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "points": [
-   "Education ministers meeting in Montego Bay adopted a regional declaration on boys' education, convened by Jamaica's education ministry with UNESCO and the Caribbean Development Bank; UNESCO lists ten jurisdictions whose ministers endorsed it, including Jamaica, Antigua and Barbuda, The Bahamas, Suriname and St Vincent and the Grenadines.",
-   "The declaration's six priorities centre on data, early identification of at-risk boys, teachers and families rather than on reading itself, but UNESCO names stronger literacy and numeracy foundations as one way to keep boys engaged; signatories plan to carry the agenda to UNESCO's 2027 Global Education Meeting.",
-   "Results to watch this month: UNESCO said first ERCE 2025 results for Grade 3 and Grade 6 reading are due in December 2026. Of the 18 participating systems, Cuba and the Dominican Republic are the Caribbean ones; no CARICOM state takes part.",
+   "A quiet week for Caribbean literacy news: the main new item is from Guyana, where a child-led book drive gave children's books to the National Library in New Amsterdam to support its literacy promotion work.",
+   "The Montego Bay declaration on boys' education (reported 3 December) remains the week's main regional development; its six priorities centre on data, early identification, teachers and families, with stronger literacy foundations named as one lever.",
+   "Results to watch: UNESCO has said first ERCE 2025 results for Grade 3 and Grade 6 reading will be presented in December 2026. As of today's searches no release has been found; Cuba and the Dominican Republic are the Caribbean participants, and no CARICOM state takes part.",
    "No new Caribbean literacy statistics were published this week. Today's scheduled World Bank check could not run, so the series is still recorded as last updated 11 November 2026 per the 5 December check."
   ]
  },
@@ -35,6 +35,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-06-kaieteur-library",
+   "date": "2026-12-06",
+   "title": "At 11, Jahleel turns love of reading into 38-book gift to New Amsterdam Library",
+   "source": "Kaieteur News",
+   "url": "https://kaieteurnewsonline.com/2026/12/06/at-11-jahleel-turns-love-of-reading-into-38-book-gift-to-new-amsterdam-library/",
+   "country": "GUY",
+   "topic": "Reading culture",
+   "type": "news",
+   "summary": "An 11-year-old's youth-led book drive handed a donation of children's books to the National Library in New Amsterdam. A library representative said the gift adds to its collection and supports the library's work promoting literacy among young readers."
+  },
   {
    "id": "n-2026-12-03-unesco-montego-bay-boys",
    "date": "2026-12-03",
