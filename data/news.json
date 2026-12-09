@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-08",
-  "updated": "2026-12-08T21:58:01.493Z",
+  "edition": "2026-12-09",
+  "updated": "2026-12-09T10:47:56.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "points": [
-   "A quiet week for Caribbean literacy news: the main new item is from Guyana, where a child-led book drive gave children's books to the National Library in New Amsterdam to support its literacy promotion work.",
-   "The Montego Bay declaration on boys' education (reported 3 December) remains the week's main regional development; its six priorities centre on data, early identification, teachers and families, with stronger literacy foundations named as one lever.",
-   "Results to watch: UNESCO has said first ERCE 2025 results for Grade 3 and Grade 6 reading will be presented in December 2026. As of today's searches no release has been found; Cuba and the Dominican Republic are the Caribbean participants, and no CARICOM state takes part.",
-   "No new Caribbean literacy statistics were published this week. Today's scheduled World Bank check could not run, so the series is still recorded as last updated 11 November 2026 per the 5 December check."
+   "Language recognition abroad: New York State now accepts Jamaican Patois as a home language for its Seal of Biliteracy, a diaspora development that bears on long-running debates about the place of Jamaican Creole in literacy teaching at home.",
+   "Otherwise a quiet day: today's searches across Jamaica, Trinidad and Tobago, Guyana, Barbados, the OECS, Haiti and Suriname found no other new literacy stories from the past week.",
+   "Still pending: UNESCO has said first ERCE 2025 Grade 3 and Grade 6 reading results would be presented in December 2026; no release had been found as of today. Cuba and the Dominican Republic are the Caribbean participants; no CARICOM state takes part.",
+   "No new Caribbean literacy statistics were published. Today's scheduled World Bank check could not run, so the series is still recorded as last updated 11 November 2026 per the 5 December check."
   ]
  },
  "data_watch": [
@@ -35,6 +35,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-09-gleaner-patois-biliteracy",
+   "date": "2026-12-09",
+   "title": "‘Wi chat yuh language’ - New York schools recognise Jamaican Patois in bilingual programme",
+   "source": "The Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261209/wi-chat-yuh-language-new-york-schools-recognise-jamaican-patois-bilingual",
+   "country": "JAM",
+   "topic": "Language education",
+   "type": "news",
+   "summary": "New York State now lists Jamaican Patois as a qualifying home language for its Seal of Biliteracy, so Jamaican students in New York City schools can sit an approved proficiency exam to earn it. A related capstone project developed with UWI support and focused on Louise Bennett-Coverley is due next spring."
+  },
   {
    "id": "n-2026-12-06-kaieteur-library",
    "date": "2026-12-06",
