@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-09",
-  "updated": "2026-12-09T10:47:56.000Z",
+  "edition": "2026-12-10",
+  "updated": "2026-12-10T00:57:39.895Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
+  "automated": true,
   "points": [
-   "Language recognition abroad: New York State now accepts Jamaican Patois as a home language for its Seal of Biliteracy, a diaspora development that bears on long-running debates about the place of Jamaican Creole in literacy teaching at home.",
-   "Otherwise a quiet day: today's searches across Jamaica, Trinidad and Tobago, Guyana, Barbados, the OECS, Haiti and Suriname found no other new literacy stories from the past week.",
-   "Still pending: UNESCO has said first ERCE 2025 Grade 3 and Grade 6 reading results would be presented in December 2026; no release had been found as of today. Cuba and the Dominican Republic are the Caribbean participants; no CARICOM state takes part.",
-   "No new Caribbean literacy statistics were published. Today's scheduled World Bank check could not run, so the series is still recorded as last updated 11 November 2026 per the 5 December check."
+   "Automated digest: 3 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (1), GUY (1), regional (1).",
+   "0 new headline(s) were found in today's check.",
+   "A written briefing will replace this digest when the Observatory reviews today's news."
   ]
  },
  "data_watch": [
