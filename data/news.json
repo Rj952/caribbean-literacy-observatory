@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-12-10",
-  "updated": "2026-12-10T00:57:39.895Z",
+  "updated": "2026-12-10T10:47:47.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -10,11 +10,11 @@
  },
  "briefing": {
   "date": "2026-12-10",
-  "automated": true,
   "points": [
-   "Automated digest: 3 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (1), GUY (1), regional (1).",
-   "0 new headline(s) were found in today's check.",
-   "A written briefing will replace this digest when the Observatory reviews today's news."
+   "Saint Lucia is building diagnostic capacity for reading: its PERT programme reports 67 of a planned 100 teachers trained to use the Mico Diagnostic Reading Test–II, with a third cohort in January 2027. Shared screening tools are what let schools spot reading difficulties early and compare progress.",
+   "Home language keeps coming up as a literacy question. Haiti's Creole Academy used the International Festival of Creole Literature to argue for Creole in science teaching, a week after New York added Jamaican Patois to its Seal of Biliteracy languages.",
+   "The regional frame for the term ahead is set: the 17-country Montego Bay pledge on boys' education and the OECS programme with IIEP-UNESCO, UIS and UNICEF on education data both point to closer tracking of who is falling behind in reading.",
+   "The Observatory's searches found no new literacy statistics from the World Bank, UNESCO, UNICEF or the OECD for Caribbean countries this week; the World Bank literacy series was last updated on 11 November 2026."
   ]
  },
  "data_watch": [
@@ -35,6 +35,28 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-09-voice-pert-literacy",
+   "date": "2026-12-09",
+   "title": "Professional Development Initiative Enhances Literacy Education in Saint Lucia",
+   "source": "The Voice (Saint Lucia)",
+   "url": "https://thevoiceslu.com/2026/12/professional-development-initiative-enhances-literacy-education-in-saint-lucia/",
+   "country": "LCA",
+   "topic": "Literacy pedagogy",
+   "type": "news",
+   "summary": "Saint Lucia's PERT programme, backed by the Caribbean Development Bank and the Global Partnership for Education, is training literacy coaches and teachers on executive functioning and the Mico Diagnostic Reading Test–II. The report says 67 of a planned 100 teachers have been trained, with a third cohort due in January 2027."
+  },
+  {
+   "id": "n-2026-12-03-nouvelliste-fel-creole",
+   "date": "2026-12-03",
+   "title": "8th Edition of the International Festival of Creole Literature Highlights Creole Language in Science",
+   "source": "Le Nouvelliste",
+   "url": "https://lenouvelliste.com/en/article/274516/8th-edition-of-the-international-festival-of-creole-literature-highlights-creole-language-in-science",
+   "country": "HTI",
+   "topic": "Language education",
+   "type": "news",
+   "summary": "Opening the eighth International Festival of Creole Literature in Pétion-Ville, the president of the Haitian Creole Academy argued that Creole is fit for scientific teaching and research, not only storytelling. She named the 2027 festival theme around Creole and science."
+  },
   {
    "id": "n-2026-12-09-gleaner-patois-biliteracy",
    "date": "2026-12-09",
