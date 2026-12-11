@@ -16,7 +16,7 @@
    "survey",
    "database"
   ],
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "procedure": "docs/COVERAGE-AUDIT.md"
  },
  "records": [
@@ -373,6 +373,25 @@
     "status": "approved",
     "checked_on": "2026-11-27",
     "level": "Listed by search; live check by link test"
+   }
+  },
+  {
+   "id": "grd-cpa-2007-2008",
+   "countries": [
+    "GRD"
+   ],
+   "categories": [
+    "survey"
+   ],
+   "title": "Country Poverty Assessment: Grenada, Carriacou and Petit Martinique 2007/08, Volume 1: Main Report",
+   "publisher": "Government of Grenada with the Caribbean Development Bank (prepared by Kairi Consultants Limited; Central Statistical Office copy)",
+   "url": "https://stats.gov.gd/wp-content/uploads/2021/05/Grenada_CPA_-_Vol._1_Main_Report__Submitted_.pdf",
+   "year": 2008,
+   "literacy": "Survey of Living Conditions 2007/08; reports a literacy rate of 96.7 per cent for persons aged 15–24 (2008 SLC), and the education chapter has a literacy section with Table 8.1, literacy level of persons aged 15 and over by age and quintile.",
+   "review": {
+    "status": "approved",
+    "checked_on": "2026-12-11",
+    "level": "Full page opened"
    }
   },
   {
@@ -1561,61 +1580,55 @@
    "country": "ATG",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. The Survey of Living Conditions and Household Budgets 2005–2006 (IHSN catalogue) asks about textbooks and examinations passed, but no literacy question was found.",
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-11"
   },
   {
    "country": "BHS",
    "category": "survey",
-   "note": "No MICS or DHS survey with literacy found. The Bahamas Living Conditions Survey 2001 (Department of Statistics, 2004) was opened: its education chapter covers enrolment and qualifications, not literacy.",
-   "checked_on": "2026-12-09"
+   "note": "No MICS or DHS survey with literacy found. The Bahamas Living Conditions Survey 2001 (Department of Statistics, 2004) was opened: its education chapter covers enrolment and qualifications, not literacy. The 2022 Census Island Report (Bahamas National Statistical Institute, June 2026) was opened: it covers educational attainment and school attendance, with no literacy table (and is a census, not a survey).",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "BRB",
    "category": "ministry",
-   "note": "No recent education statistical digest found online. The CARICOM Secretariat library catalogues a Digest of Education Statistics 1995–1999 (Ministry of Education, 2002) with no online copy. The Ministry reported National Literacy Programme reading results in April 2026 through the press only. A \"2019/2020 Education Statistics Digest\" found by search in the UWI library repository is the Trinidad and Tobago digest, not Barbados.",
-   "checked_on": "2026-12-09"
-  },
-  {
-   "country": "GRD",
-   "category": "survey",
-   "note": "Survey of Living Conditions and Household Budget Survey 2018/19 exists; the World Bank reports on it (2021 poverty update; 2022 fiscal incidence study) cover enrolment and attendance but hold no literacy data. No MICS or DHS found.",
-   "checked_on": "2026-12-09"
+   "note": "No recent education statistical digest found online. The CARICOM Secretariat library catalogues a Digest of Education Statistics 1995–1999 (Ministry of Education, 2002) with no online copy. The Ministry reported National Literacy Programme reading results in April 2026 through the press only. A \"2019/2020 Education Statistics Digest\" found by search in the UWI library repository is the Trinidad and Tobago digest, not Barbados. A Ministerial Statement on the Education Transformation Agenda (Parliament of Barbados) gives Common Entrance English results and reading-programme numbers but is not a statistical digest.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "GUY",
    "category": "ministry",
    "note": "Only 2003–2005 ministry digests found (UWI library repository); literacy content not confirmed. No recent digest online; an OpenEMIS school census record (2019) has no file available.",
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-11"
   },
   {
    "country": "KNA",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. Government news reported preparations for a Country Poverty Assessment in 2018, but no published report with literacy data was found online.",
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-11"
   },
   {
    "country": "MSR",
    "category": "survey",
-   "note": "A 2020 MICS was planned; no published results found. The Country Poverty Assessment (2012) supplementary volume holds no literacy data; a 2025 Household Budgetary Survey–Survey of Living Conditions has been launched, with no results yet. The 'Household Survey 2022' on gov.ms was opened: it is a health (morbidity and risk factor) survey with no education or literacy data.",
-   "checked_on": "2026-12-07"
+   "note": "A 2020 MICS was planned; no published results found. The Country Poverty Assessment (2012) supplementary volume holds no literacy data; a 2025 Household Budgetary Survey–Survey of Living Conditions has been launched, with no results yet. The 'Household Survey 2022' on gov.ms was opened: it is a health (morbidity and risk factor) survey with no education or literacy data. As of December 2026 no results from the 2025 Household Budgetary Survey–Survey of Living Conditions had been published.",
+   "checked_on": "2026-12-11"
   },
   {
    "country": "SUR",
    "category": "ministry",
    "note": "No ministry education statistics digest with literacy data found online. The General Bureau of Statistics yearbook (2020/2021/2022) carries the main education tables. The Ministry of Education, Science and Culture annual report 2025 (gov.sr) was opened: it has school and pupil counts but no literacy data.",
-   "checked_on": "2026-12-07"
+   "checked_on": "2026-12-11"
   },
   {
    "country": "SUR",
    "category": "assessment",
    "note": "No national literacy assessment results found. A UNICEF press release (March 2024) cites MICS 2018 foundational reading data only; the ministry annual report 2025 (gov.sr) was opened and names reading projects but gives no assessment results. The UNICEF Foundational Learning Action Tracker 2026 scorecard (based on 2025 data) records an annual national early-grade reading and/or mathematics assessment, but gives no results.",
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-11"
   },
   {
    "country": "MSR",
    "category": "database",
    "note": "Montserrat is not in the World Bank series. The UNICEF Data country page for Montserrat could not be opened to confirm any literacy or learning indicators; the UNICEF Eastern Caribbean Montserrat country profile was opened and gives school enrolment only.",
-   "checked_on": "2026-12-09"
+   "checked_on": "2026-12-11"
   }
  ]
 }
