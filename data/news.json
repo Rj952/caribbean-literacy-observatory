@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-10",
-  "updated": "2026-12-10T10:47:47.000Z",
+  "edition": "2026-12-11",
+  "updated": "2026-12-11T03:35:44.444Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
+  "automated": true,
   "points": [
-   "Saint Lucia is building diagnostic capacity for reading: its PERT programme reports 67 of a planned 100 teachers trained to use the Mico Diagnostic Reading Test–II, with a third cohort in January 2027. Shared screening tools are what let schools spot reading difficulties early and compare progress.",
-   "Home language keeps coming up as a literacy question. Haiti's Creole Academy used the International Festival of Creole Literature to argue for Creole in science teaching, a week after New York added Jamaican Patois to its Seal of Biliteracy languages.",
-   "The regional frame for the term ahead is set: the 17-country Montego Bay pledge on boys' education and the OECS programme with IIEP-UNESCO, UIS and UNICEF on education data both point to closer tracking of who is falling behind in reading.",
-   "The Observatory's searches found no new literacy statistics from the World Bank, UNESCO, UNICEF or the OECD for Caribbean countries this week; the World Bank literacy series was last updated on 11 November 2026."
+   "Automated digest: 3 literacy-related stories and releases from the past seven days are listed below; most coverage: LCA (1), JAM (1), GUY (1).",
+   "0 new headline(s) were found in today's check.",
+   "A written briefing will replace this digest when the Observatory reviews today's news."
   ]
  },
  "data_watch": [

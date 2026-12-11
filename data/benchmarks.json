@@ -1,7 +1,7 @@
 {
  "meta": {
   "description": "Comparative benchmarks. Literacy-rate averages are World Bank aggregates of UNESCO Institute for Statistics data (most recent non-empty value). PISA figures are from the OECD.",
-  "retrieved": "2026-12-10",
+  "retrieved": "2026-12-11",
   "caution": "Benchmark years differ from country years. Aggregates are computed by the World Bank, partly from UIS estimates; OECD members are near-universal on basic literacy rates, so the rate cannot show differences in reading proficiency."
  },
  "aggregates": [
@@ -31,7 +31,7 @@
    "value": 96.0199966430664,
    "source_url": "https://api.worldbank.org/v2/country/CSS/indicator/SE.ADT.1524.LT.ZS?format=json&date=2009",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-zs-lcn-2024",
@@ -41,7 +41,7 @@
    "value": 98.6800003051758,
    "source_url": "https://api.worldbank.org/v2/country/LCN/indicator/SE.ADT.1524.LT.ZS?format=json&date=2024",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-zs-oed-2022",
@@ -51,7 +51,7 @@
    "value": 99.2799987792969,
    "source_url": "https://api.worldbank.org/v2/country/OED/indicator/SE.ADT.1524.LT.ZS?format=json&date=2022",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-zs-wld-2024",
@@ -61,7 +61,7 @@
    "value": 93.1100006103516,
    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SE.ADT.1524.LT.ZS?format=json&date=2024",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-fe-zs-css-2009",
@@ -71,7 +71,7 @@
    "value": 97.4499969482422,
    "source_url": "https://api.worldbank.org/v2/country/CSS/indicator/SE.ADT.1524.LT.FE.ZS?format=json&date=2009",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-fe-zs-lcn-2024",
@@ -81,7 +81,7 @@
    "value": 98.870002746582,
    "source_url": "https://api.worldbank.org/v2/country/LCN/indicator/SE.ADT.1524.LT.FE.ZS?format=json&date=2024",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-fe-zs-oed-2022",
@@ -91,7 +91,7 @@
    "value": 99.3000030517578,
    "source_url": "https://api.worldbank.org/v2/country/OED/indicator/SE.ADT.1524.LT.FE.ZS?format=json&date=2022",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-fe-zs-wld-2024",
@@ -101,7 +101,7 @@
    "value": 92.0199966430664,
    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SE.ADT.1524.LT.FE.ZS?format=json&date=2024",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-ma-zs-css-2009",
@@ -111,7 +111,7 @@
    "value": 94.620002746582,
    "source_url": "https://api.worldbank.org/v2/country/CSS/indicator/SE.ADT.1524.LT.MA.ZS?format=json&date=2009",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-ma-zs-lcn-2024",
@@ -121,7 +121,7 @@
    "value": 98.4899978637695,
    "source_url": "https://api.worldbank.org/v2/country/LCN/indicator/SE.ADT.1524.LT.MA.ZS?format=json&date=2024",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-ma-zs-oed-2022",
@@ -131,7 +131,7 @@
    "value": 99.2699966430664,
    "source_url": "https://api.worldbank.org/v2/country/OED/indicator/SE.ADT.1524.LT.MA.ZS?format=json&date=2022",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-1524-lt-ma-zs-wld-2024",
@@ -141,7 +141,7 @@
    "value": 94.129997253418,
    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SE.ADT.1524.LT.MA.ZS?format=json&date=2024",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-litr-zs-css-2008",
@@ -151,7 +151,7 @@
    "value": 91.0199966430664,
    "source_url": "https://api.worldbank.org/v2/country/CSS/indicator/SE.ADT.LITR.ZS?format=json&date=2008",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-litr-zs-lcn-2024",
@@ -161,7 +161,7 @@
    "value": 94.9499969482422,
    "source_url": "https://api.worldbank.org/v2/country/LCN/indicator/SE.ADT.LITR.ZS?format=json&date=2024",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-litr-zs-oed-2020",
@@ -171,7 +171,7 @@
    "value": 97.2099990844727,
    "source_url": "https://api.worldbank.org/v2/country/OED/indicator/SE.ADT.LITR.ZS?format=json&date=2020",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   },
   {
    "id": "wb-se-adt-litr-zs-wld-2024",
@@ -181,7 +181,7 @@
    "value": 87.7399978637695,
    "source_url": "https://api.worldbank.org/v2/country/WLD/indicator/SE.ADT.LITR.ZS?format=json&date=2024",
    "licence": "CC BY 4.0",
-   "retrieved": "2026-12-10"
+   "retrieved": "2026-12-11"
   }
  ],
  "pisa": {
