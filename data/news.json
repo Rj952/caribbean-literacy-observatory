@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-12-11",
-  "updated": "2026-12-11T03:35:44.444Z",
+  "updated": "2026-12-11T10:43:07.777Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -10,11 +10,11 @@
  },
  "briefing": {
   "date": "2026-12-11",
-  "automated": true,
   "points": [
-   "Automated digest: 3 literacy-related stories and releases from the past seven days are listed below; most coverage: LCA (1), JAM (1), GUY (1).",
-   "0 new headline(s) were found in today's check.",
-   "A written briefing will replace this digest when the Observatory reviews today's news."
+   "Language policy is the conversation in Jamaica this week: The Gleaner’s 11 December editorial builds on New York’s recognition of Jamaican Creole for its Seal of Biliteracy and calls for Creole to be used as a bridge to English in Jamaican primary classrooms.",
+   "School-level reading promotion continues to anchor literacy news: Godfrey Stewart High ran its first Grade Eight Reading Competition around a Jamaican novel, joining recent fairs, book donations and library efforts in Jamaica, Guyana, Antigua and Nevis.",
+   "Regional context: ministers at the Kingston boys’ education conference (30 November–2 December) signed a declaration, but the challenges they raised centred on enrolment, the shortage of male teachers and dropouts rather than literacy specifically.",
+   "No new literacy statistics were released this week by the World Bank, UNESCO, UNICEF, the OECD or CXC; today’s searches in Trinidad and Tobago, Barbados, the Bahamas, Belize, Haiti and Suriname found no new literacy-specific coverage."
   ]
  },
  "data_watch": [
@@ -35,6 +35,28 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-11-gleaner-godfrey-stewart",
+   "date": "2026-12-11",
+   "title": "THE WRITE STUFF",
+   "source": "The Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261211/write-stuff",
+   "country": "JAM",
+   "topic": "Reading promotion",
+   "type": "news",
+   "summary": "Godfrey Stewart High School held its first Grade Eight Reading Competition, run by its Literacy Department around C. Everard Palmer’s novel The Wooing of Beppo Tate. About 250 students took part, and finalists wrote an alternative ending to the book."
+  },
+  {
+   "id": "n-2026-12-11-gleaner-editorial-patois",
+   "date": "2026-12-11",
+   "title": "Editorial | New York’s greenlight of Patois",
+   "source": "The Gleaner",
+   "url": "https://jamaica-gleaner.com/article/commentary/20261211/editorial-new-yorks-greenlight-patois",
+   "country": "JAM",
+   "topic": "Language education",
+   "type": "opinion",
+   "summary": "The Gleaner’s editorial welcomes New York’s recognition of Jamaican Creole for its biliteracy seal and argues Jamaica should formally recognise Creole as most citizens’ first language. It urges using Creole as a bridge to English in primary classrooms to tackle weak literacy and CSEC English results."
+  },
   {
    "id": "n-2026-12-09-voice-pert-literacy",
    "date": "2026-12-09",
