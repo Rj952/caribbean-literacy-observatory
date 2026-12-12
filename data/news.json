@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-12-12",
-  "updated": "2026-12-12T03:27:59.958Z",
+  "updated": "2026-12-12T10:48:04.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -10,11 +10,12 @@
  },
  "briefing": {
   "date": "2026-12-12",
-  "automated": true,
   "points": [
-   "Automated digest: 5 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (3), LCA (1), GUY (1).",
-   "0 new headline(s) were found in today's check.",
-   "A written briefing will replace this digest when the Observatory reviews today's news."
+   "The Caribbean Development Bank has put foundational learning, and literacy in particular, at the top of its five priorities for re-engaging boys, building on the Montego Bay Declaration adopted by 17 countries earlier this month.",
+   "Language of instruction remains in focus in Jamaica: The Gleaner's coverage and editorial on New York City schools recognising Jamaican Patois revive the question of how home language supports reading in English.",
+   "Teacher capacity is the lever in Saint Lucia, where a professional development initiative is strengthening how literacy is taught in classrooms.",
+   "School and community reading activity continues, from a Grade 8 reading competition at Godfrey Stewart High in Jamaica to a child-led book donation in New Amsterdam, Guyana.",
+   "This week's searches found no new Caribbean literacy statistics from regional ministries, CXC or the major international agencies; data_watch is unchanged."
   ]
  },
  "data_watch": [
@@ -35,6 +36,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-10-cdb-boys-education",
+   "date": "2026-12-10",
+   "title": "CDB Calls for Caribbean Education Systems to Be Better Equipped to Engage Boys",
+   "source": "Caribbean Development Bank",
+   "url": "https://www.caribank.org/newsroom/news-and-events/cdb-calls-caribbean-education-systems-be-better-equipped-engage-boys",
+   "country": "REGIONAL",
+   "topic": "Boys' education",
+   "type": "official",
+   "summary": "Speaking at the Montego Bay regional conference on boys' education, the Caribbean Development Bank urged governments to make school systems work better for boys. It named foundational learning, especially literacy, as the first of five priorities, alongside curricula, teachers, school climate and evidence-based policy."
+  },
   {
    "id": "n-2026-12-11-gleaner-godfrey-stewart",
    "date": "2026-12-11",
