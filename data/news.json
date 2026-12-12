@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-11",
-  "updated": "2026-12-11T10:43:07.777Z",
+  "edition": "2026-12-12",
+  "updated": "2026-12-12T03:27:59.958Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
+  "automated": true,
   "points": [
-   "Language policy is the conversation in Jamaica this week: The Gleaner’s 11 December editorial builds on New York’s recognition of Jamaican Creole for its Seal of Biliteracy and calls for Creole to be used as a bridge to English in Jamaican primary classrooms.",
-   "School-level reading promotion continues to anchor literacy news: Godfrey Stewart High ran its first Grade Eight Reading Competition around a Jamaican novel, joining recent fairs, book donations and library efforts in Jamaica, Guyana, Antigua and Nevis.",
-   "Regional context: ministers at the Kingston boys’ education conference (30 November–2 December) signed a declaration, but the challenges they raised centred on enrolment, the shortage of male teachers and dropouts rather than literacy specifically.",
-   "No new literacy statistics were released this week by the World Bank, UNESCO, UNICEF, the OECD or CXC; today’s searches in Trinidad and Tobago, Barbados, the Bahamas, Belize, Haiti and Suriname found no new literacy-specific coverage."
+   "Automated digest: 5 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (3), LCA (1), GUY (1).",
+   "0 new headline(s) were found in today's check.",
+   "A written briefing will replace this digest when the Observatory reviews today's news."
   ]
  },
  "data_watch": [
