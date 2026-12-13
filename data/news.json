@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-12-13",
-  "updated": "2026-12-13T02:06:11.908Z",
+  "updated": "2026-12-13T10:48:23.640Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -10,11 +10,12 @@
  },
  "briefing": {
   "date": "2026-12-13",
-  "automated": true,
   "points": [
-   "Automated digest: 6 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (3), regional (1), LCA (1), GUY (1).",
-   "0 new headline(s) were found in today's check.",
-   "A written briefing will replace this digest when the Observatory reviews today's news."
+   "No new Caribbean literacy stories turned up in today's checks across national outlets, ministries, CXC and the international agencies, so this briefing looks back over the past week.",
+   "Boys' learning is now a regional agenda: the declaration adopted by 17 countries in Montego Bay and the Caribbean Development Bank's follow-up both place stronger literacy foundations near the top of the response.",
+   "Language of instruction is the week's live debate. New York's recognition of Jamaican Patois for its Seal of Biliteracy prompted a Gleaner editorial urging Creole as a bridge to English, echoing Haitian arguments that Creole can carry academic and scientific learning.",
+   "In Saint Lucia, a CDB- and GPE-backed programme is training literacy coaches and teachers in reading diagnostics, with a further cohort reported for January 2027.",
+   "Reading for pleasure continues at school and community level, from a Grade 8 reading competition in Jamaica to a child-led book donation to a library in New Amsterdam, Guyana."
   ]
  },
  "data_watch": [
