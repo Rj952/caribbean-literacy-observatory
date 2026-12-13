@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-12",
-  "updated": "2026-12-12T10:48:04.000Z",
+  "edition": "2026-12-13",
+  "updated": "2026-12-13T02:06:11.908Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,13 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
+  "automated": true,
   "points": [
-   "The Caribbean Development Bank has put foundational learning, and literacy in particular, at the top of its five priorities for re-engaging boys, building on the Montego Bay Declaration adopted by 17 countries earlier this month.",
-   "Language of instruction remains in focus in Jamaica: The Gleaner's coverage and editorial on New York City schools recognising Jamaican Patois revive the question of how home language supports reading in English.",
-   "Teacher capacity is the lever in Saint Lucia, where a professional development initiative is strengthening how literacy is taught in classrooms.",
-   "School and community reading activity continues, from a Grade 8 reading competition at Godfrey Stewart High in Jamaica to a child-led book donation in New Amsterdam, Guyana.",
-   "This week's searches found no new Caribbean literacy statistics from regional ministries, CXC or the major international agencies; data_watch is unchanged."
+   "Automated digest: 6 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (3), regional (1), LCA (1), GUY (1).",
+   "0 new headline(s) were found in today's check.",
+   "A written briefing will replace this digest when the Observatory reviews today's news."
   ]
  },
  "data_watch": [
@@ -240,39 +239,6 @@
    "title": "An AI campus is not proof of quality higher education",
    "source": "universityworldnews.com",
    "url": "https://www.universityworldnews.com/post.php?story=20261124145413165",
-   "country": "REGIONAL",
-   "topic": "Literacy",
-   "type": "headline",
-   "summary": ""
-  },
-  {
-   "id": "h-0YS1iYXJiYXJhLWNvdW50eS8",
-   "date": "2026-11-28",
-   "title": "From Knowledge to Action : Rooted Food is Medicine Programs Build Confidence for Better Health Across Santa Barbara County",
-   "source": "independent.com",
-   "url": "https://www.independent.com/2026/11/28/from-knowledge-to-action-rooteds-food-is-medicine-programs-build-confidence-for-better-health-across-santa-barbara-county/",
-   "country": "REGIONAL",
-   "topic": "Literacy",
-   "type": "headline",
-   "summary": ""
-  },
-  {
-   "id": "h-ZXN0LW5vdi0yOC0yMDI2LTIv",
-   "date": "2026-11-28",
-   "title": "COMMUNITY DIGEST : Nov . 28 , 2026",
-   "source": "citizensvoice.com",
-   "url": "https://www.citizensvoice.com/2026/11/28/community-digest-nov-28-2026-2/",
-   "country": "REGIONAL",
-   "topic": "Literacy",
-   "type": "headline",
-   "summary": ""
-  },
-  {
-   "id": "h-RhLWNlbnRyZS1wcm9wb3NhbA",
-   "date": "2026-11-28",
-   "title": "Portmore church leaders push back against AI data centre proposal",
-   "source": "jamaica-gleaner.com",
-   "url": "https://jamaica-gleaner.com/article/news/20261128/portmore-church-leaders-push-back-against-ai-data-centre-proposal",
    "country": "REGIONAL",
    "topic": "Literacy",
    "type": "headline",
