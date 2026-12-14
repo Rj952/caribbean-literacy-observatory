@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-12-14",
-  "updated": "2026-12-14T01:59:14.528Z",
+  "updated": "2026-12-14T10:48:30.753Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -10,11 +10,12 @@
  },
  "briefing": {
   "date": "2026-12-14",
-  "automated": true,
   "points": [
-   "Automated digest: 5 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (3), regional (1), LCA (1).",
-   "0 new headline(s) were found in today's check.",
-   "A written briefing will replace this digest when the Observatory reviews today's news."
+   "Today's checks across national outlets, ministries, CXC, the OECS and the international agencies found one new Caribbean literacy story; no new literacy data was published, and the World Bank series still carries its 11 November 2026 update.",
+   "In Jamaica, a free school eye-care drive in Hanover is a reminder that some reading difficulties start with uncorrected vision, and that screening can sit alongside reading instruction in literacy plans.",
+   "Boys' learning remains the main regional thread after the Montego Bay declaration and the Caribbean Development Bank's call to put foundational literacy first.",
+   "The language-of-instruction debate continues, with New York's recognition of Jamaican Patois for biliteracy and Haitian arguments for Creole in schools both pointing to the home language as a bridge to reading.",
+   "Watch for follow-up on Saint Lucia's literacy-coach training and St Vincent and the Grenadines' push for every child to read at grade level by Grade 6."
   ]
  },
  "data_watch": [
@@ -35,6 +36,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-11-gleaner-eye-care-hanover",
+   "date": "2026-12-11",
+   "title": "Sight for young eyes",
+   "source": "The Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261211/sight-young-eyes",
+   "country": "JAM",
+   "topic": "Barriers to reading",
+   "type": "news",
+   "summary": "The non-profit See Better. Learn Better screened primary students at 12 Hanover schools in November and gave glasses to children who needed them. Teachers quoted in the report link uncorrected vision to difficulty reading, and the group says it is working with the Ministry of Health on a national children's eye-care programme."
+  },
   {
    "id": "n-2026-12-10-cdb-boys-education",
    "date": "2026-12-10",
