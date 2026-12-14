@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-13",
-  "updated": "2026-12-13T10:48:23.640Z",
+  "edition": "2026-12-14",
+  "updated": "2026-12-14T01:59:14.528Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,13 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
+  "automated": true,
   "points": [
-   "No new Caribbean literacy stories turned up in today's checks across national outlets, ministries, CXC and the international agencies, so this briefing looks back over the past week.",
-   "Boys' learning is now a regional agenda: the declaration adopted by 17 countries in Montego Bay and the Caribbean Development Bank's follow-up both place stronger literacy foundations near the top of the response.",
-   "Language of instruction is the week's live debate. New York's recognition of Jamaican Patois for its Seal of Biliteracy prompted a Gleaner editorial urging Creole as a bridge to English, echoing Haitian arguments that Creole can carry academic and scientific learning.",
-   "In Saint Lucia, a CDB- and GPE-backed programme is training literacy coaches and teachers in reading diagnostics, with a further cohort reported for January 2027.",
-   "Reading for pleasure continues at school and community level, from a Grade 8 reading competition in Jamaica to a child-led book donation to a library in New Amsterdam, Guyana."
+   "Automated digest: 5 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (3), regional (1), LCA (1).",
+   "0 new headline(s) were found in today's check.",
+   "A written briefing will replace this digest when the Observatory reviews today's news."
   ]
  },
  "data_watch": [
@@ -211,39 +210,6 @@
    "topic": "Foundational literacy",
    "type": "news",
    "summary": "At the opening of Literacy Week at Ellerton Primary School, a Ministry of Education Transformation literacy lead urged pupils to build reading habits early. She stressed encouragement, access to books and practice at home and school, and the role of reading across every subject."
-  },
-  {
-   "id": "h-ZXN0LW5vdi0yOS0yMDI2LTIv",
-   "date": "2026-11-29",
-   "title": "COMMUNITY DIGEST : Nov . 29 , 2026",
-   "source": "citizensvoice.com",
-   "url": "https://www.citizensvoice.com/2026/11/29/community-digest-nov-29-2026-2/",
-   "country": "REGIONAL",
-   "topic": "Literacy",
-   "type": "headline",
-   "summary": ""
-  },
-  {
-   "id": "h-ZWNobmljYWwtdHJhaW5pbmcv",
-   "date": "2026-11-29",
-   "title": "Agro - processing startups receive entrepreneurship and technical training",
-   "source": "amandala.com.bz",
-   "url": "https://amandala.com.bz/news/agro-processing-startups-receive-entrepreneurship-and-technical-training/",
-   "country": "REGIONAL",
-   "topic": "Literacy",
-   "type": "headline",
-   "summary": ""
-  },
-  {
-   "id": "h-9MjAyNjExMjQxNDU0MTMxNjU",
-   "date": "2026-11-29",
-   "title": "An AI campus is not proof of quality higher education",
-   "source": "universityworldnews.com",
-   "url": "https://www.universityworldnews.com/post.php?story=20261124145413165",
-   "country": "REGIONAL",
-   "topic": "Literacy",
-   "type": "headline",
-   "summary": ""
   },
   {
    "id": "n-2026-11-30-gleaner-hill",
