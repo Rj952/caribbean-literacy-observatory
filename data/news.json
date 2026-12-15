@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-14",
-  "updated": "2026-12-14T10:48:30.753Z",
+  "edition": "2026-12-15",
+  "updated": "2026-12-15T07:46:07.953Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,13 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
+  "automated": true,
   "points": [
-   "Today's checks across national outlets, ministries, CXC, the OECS and the international agencies found one new Caribbean literacy story; no new literacy data was published, and the World Bank series still carries its 11 November 2026 update.",
-   "In Jamaica, a free school eye-care drive in Hanover is a reminder that some reading difficulties start with uncorrected vision, and that screening can sit alongside reading instruction in literacy plans.",
-   "Boys' learning remains the main regional thread after the Montego Bay declaration and the Caribbean Development Bank's call to put foundational literacy first.",
-   "The language-of-instruction debate continues, with New York's recognition of Jamaican Patois for biliteracy and Haitian arguments for Creole in schools both pointing to the home language as a bridge to reading.",
-   "Watch for follow-up on Saint Lucia's literacy-coach training and St Vincent and the Grenadines' push for every child to read at grade level by Grade 6."
+   "Automated digest: 6 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (4), regional (1), LCA (1).",
+   "0 new headline(s) were found in today's check.",
+   "A written briefing will replace this digest when the Observatory reviews today's news."
   ]
  },
  "data_watch": [
