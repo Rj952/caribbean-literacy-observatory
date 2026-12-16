@@ -1,7 +1,7 @@
 {
  "meta": {
   "edition": "2026-12-16",
-  "updated": "2026-12-16T04:46:41.266Z",
+  "updated": "2026-12-16T10:48:53.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -10,11 +10,11 @@
  },
  "briefing": {
   "date": "2026-12-16",
-  "automated": true,
   "points": [
-   "Automated digest: 6 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (4), regional (1), LCA (1).",
-   "0 new headline(s) were found in today's check.",
-   "A written briefing will replace this digest when the Observatory reviews today's news."
+   "Guyana’s education minister used her year-end review to frame foundational learning as the next priority, pointing to a new early-grades assessment and a competency-based curriculum due from 2027; the report gives no reading-specific results.",
+   "Language of instruction remains the live debate in Jamaica after New York’s recognition of Jamaican Creole in its bilingual programmes, with Gleaner commentary arguing for Creole-supported early reading.",
+   "Boys’ literacy stays on the regional agenda following the Caribbean Development Bank’s call for school systems better equipped to engage boys and the Kingston conference pledges by seventeen countries.",
+   "Our searches found no new Caribbean literacy data release from the World Bank, UNESCO, UNICEF or the OECD in the past week, so the data watch is unchanged."
   ]
  },
  "data_watch": [
@@ -35,6 +35,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-16-chronicle-guyana-education-quality",
+   "date": "2026-12-16",
+   "title": "Gov’t sharpens focus on quality education with $183.6B investment",
+   "source": "Guyana Chronicle",
+   "url": "https://guyanachronicle.com/2026/12/16/govt-sharpens-focus-on-quality-education-with-183-6b-investment/",
+   "country": "GUY",
+   "topic": "Policy and investment",
+   "type": "news",
+   "summary": "At her year-end press conference, Education Minister Sonia Parag said Guyana is shifting its focus from access to quality, citing a new early-grades assessment meant to strengthen foundational learning and a curriculum move away from rote learning from 2027. She also reported a rise in the share of pupils passing all four National Grade Six Assessment subjects."
+  },
   {
    "id": "n-2026-12-11-gleaner-eye-care-hanover",
    "date": "2026-12-11",
