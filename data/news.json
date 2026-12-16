@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-15",
-  "updated": "2026-12-15T10:47:58.739Z",
+  "edition": "2026-12-16",
+  "updated": "2026-12-16T04:46:41.266Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
+  "automated": true,
   "points": [
-   "Language of instruction is the week’s dominant Caribbean literacy theme: after New York recognised Jamaican Creole for its biliteracy seal, a Gleaner editorial and a letter to the editor both argue that using Creole alongside English in early grades could lift weak reading results in Jamaica.",
-   "Boys’ literacy stays on the regional agenda, with the Caribbean Development Bank calling for school systems better equipped to engage boys, following the Kingston conference where seventeen countries pledged action.",
-   "Classroom-level effort continues: a Saint Lucia professional-development initiative for literacy teachers and school reading competitions in Jamaica show work moving into practice, though none of these items reports measured learning gains.",
-   "Our searches found no new Caribbean literacy data release from the World Bank, UNESCO or the OECD this week; UNESCO has said the first ERCE 2025 reading results for Grades 3 and 6 are due in December 2026, with Cuba and the Dominican Republic among the Caribbean participants."
+   "Automated digest: 6 literacy-related stories and releases from the past seven days are listed below; most coverage: JAM (4), regional (1), LCA (1).",
+   "0 new headline(s) were found in today's check.",
+   "A written briefing will replace this digest when the Observatory reviews today's news."
   ]
  },
  "data_watch": [
