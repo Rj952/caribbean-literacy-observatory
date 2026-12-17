@@ -20,6 +20,12 @@
    "type": "refresh",
    "summary": "World Bank refresh: 77 new, 0 changed, 0 no longer published. Published at once and flagged; scholarly review pending.",
    "records": 77
+  },
+  {
+   "date": "2026-12-17",
+   "type": "refresh",
+   "summary": "World Bank refresh: 5 new, 5 changed, 0 no longer published. Published at once and flagged; scholarly review pending.",
+   "records": 10
   }
  ]
 }
