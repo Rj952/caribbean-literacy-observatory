@@ -16,7 +16,7 @@
    "survey",
    "database"
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "procedure": "docs/COVERAGE-AUDIT.md"
  },
  "records": [
@@ -1580,55 +1580,55 @@
    "country": "ATG",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. The Survey of Living Conditions and Household Budgets 2005–2006 (IHSN catalogue) asks about textbooks and examinations passed, but no literacy question was found.",
-   "checked_on": "2026-12-17"
+   "checked_on": "2026-12-19"
   },
   {
    "country": "BHS",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. The Bahamas Living Conditions Survey 2001 (Department of Statistics, 2004) was opened: its education chapter covers enrolment and qualifications, not literacy. The 2022 Census Island Report (Bahamas National Statistical Institute, June 2026) was opened: it covers educational attainment and school attendance, with no literacy table (and is a census, not a survey).",
-   "checked_on": "2026-12-17"
+   "checked_on": "2026-12-19"
   },
   {
    "country": "BRB",
    "category": "ministry",
    "note": "No recent education statistical digest found online. The CARICOM Secretariat library catalogues a Digest of Education Statistics 1995–1999 (Ministry of Education, 2002) with no online copy. The Ministry reported National Literacy Programme reading results in April 2026 through the press only. A \"2019/2020 Education Statistics Digest\" found by search in the UWI library repository is the Trinidad and Tobago digest, not Barbados. A Ministerial Statement on the Education Transformation Agenda (Parliament of Barbados) gives Common Entrance English results and reading-programme numbers but is not a statistical digest. A December 2026 search found only press reports of reading results and a World Bank education review (May 2026), not a ministry digest.",
-   "checked_on": "2026-12-17"
+   "checked_on": "2026-12-19"
   },
   {
    "country": "GUY",
    "category": "ministry",
    "note": "Only 2003–2005 ministry digests found (UWI library repository); literacy content not confirmed. No recent digest online; an OpenEMIS school census record (2019) has no file available. The 2003–2004 primary and secondary digests in the UWI library repository have no abstract; no newer digest found in December 2026.",
-   "checked_on": "2026-12-17"
+   "checked_on": "2026-12-19"
   },
   {
    "country": "KNA",
    "category": "survey",
    "note": "No MICS or DHS survey with literacy found. Government news reported preparations for a Country Poverty Assessment in 2018, but no published report with literacy data was found online. A Department of Statistics notice (August 2019) says the Survey of Living Conditions and Household Budgetary Survey under the Enhanced Country Poverty Assessment covers education, but as of December 2026 no report from it was found online. The Second Voluntary National Review (Ministry of Sustainable Development, June 2026) was opened: its SDG 4 section gives enrolment figures only, with no household survey or literacy data.",
-   "checked_on": "2026-12-17"
+   "checked_on": "2026-12-19"
   },
   {
    "country": "MSR",
    "category": "survey",
-   "note": "A 2020 MICS was planned; no published results found. The Country Poverty Assessment (2012) supplementary volume holds no literacy data; a 2025 Household Budgetary Survey–Survey of Living Conditions has been launched, with no results yet. The 'Household Survey 2022' on gov.ms was opened: it is a health (morbidity and risk factor) survey with no education or literacy data. As of December 2026 no results from the 2025 Household Budgetary Survey–Survey of Living Conditions had been published.",
-   "checked_on": "2026-12-17"
+   "note": "A 2020 MICS was planned; no published results found. The Country Poverty Assessment (2012) supplementary volume holds no literacy data; a 2025 Household Budgetary Survey–Survey of Living Conditions has been launched, with no results yet. The 'Household Survey 2022' on gov.ms was opened: it is a health (morbidity and risk factor) survey with no education or literacy data. As of December 2026 no results from the 2025 Household Budgetary Survey–Survey of Living Conditions had been published. The Budget Speech 2026–2027 (April 2026) describes the Household Budgetary Survey as \"near completion\" under the Enhanced Country Poverty Assessment; no results published as of December 2026.",
+   "checked_on": "2026-12-19"
   },
   {
    "country": "SUR",
    "category": "ministry",
    "note": "No ministry education statistics digest with literacy data found online. The General Bureau of Statistics yearbook (2020/2021/2022) carries the main education tables. The Ministry of Education, Science and Culture annual report 2025 (gov.sr) was opened: it has school and pupil counts but no literacy data.",
-   "checked_on": "2026-12-15"
+   "checked_on": "2026-12-19"
   },
   {
    "country": "SUR",
    "category": "assessment",
-   "note": "No national literacy assessment results found. A UNICEF press release (March 2024) cites MICS 2018 foundational reading data only; the ministry annual report 2025 (gov.sr) was opened and names reading projects but gives no assessment results. The UNICEF Foundational Learning Action Tracker 2026 scorecard (based on 2025 data) records an annual national early-grade reading and/or mathematics assessment, but gives no results. The ministry annual plan for 2026 (Ministerieel Jaarplan Beleid MINOWC 2026, gov.sr) was opened: it lists assessment tests (peilingstoetsen) for grades 2 to 8 with no scores and says the 2024–2025 round was not carried out.",
-   "checked_on": "2026-12-17"
+   "note": "No national literacy assessment results found. A UNICEF press release (March 2024) cites MICS 2018 foundational reading data only; the ministry annual report 2025 (gov.sr) was opened and names reading projects but gives no assessment results. The UNICEF Foundational Learning Action Tracker 2026 scorecard (based on 2025 data) records an annual national early-grade reading and/or mathematics assessment, but gives no results. The ministry annual plan for 2026 (Ministerieel Jaarplan Beleid MINOWC 2026, gov.sr) was opened: it lists assessment tests (peilingstoetsen) for grades 2 to 8 with no scores and says the 2024–2025 round was not carried out. A December 2026 search found only an IDB human-capital report (2026) with no Suriname assessment results and a ministry schoolbook procurement notice.",
+   "checked_on": "2026-12-19"
   },
   {
    "country": "MSR",
    "category": "database",
-   "note": "Montserrat is not in the World Bank series. The UNICEF Data country page for Montserrat could not be opened to confirm any literacy or learning indicators; the UNICEF Eastern Caribbean Montserrat country profile was opened and gives school enrolment only. The UNICEF Data SDG page for Montserrat was opened (December 2026): indicator 4.1.1 (reading and mathematics proficiency) has no data; the only learning value is 4.2.2 (organised learning before primary, 2019).",
-   "checked_on": "2026-12-15"
+   "note": "Montserrat is not in the World Bank series. The UNICEF Data country page for Montserrat could not be opened to confirm any literacy or learning indicators; the UNICEF Eastern Caribbean Montserrat country profile was opened and gives school enrolment only. The UNICEF Data SDG page for Montserrat was opened (December 2026): indicator 4.1.1 (reading and mathematics proficiency) has no data; the only learning value is 4.2.2 (organised learning before primary, 2019). The archived UNESCO GEM Report education profile page for Montserrat (education-profiles.org) was opened in December 2026: no literacy or learning data were visible.",
+   "checked_on": "2026-12-19"
   }
  ]
 }
