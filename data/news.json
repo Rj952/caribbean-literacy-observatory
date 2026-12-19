@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-18",
-  "updated": "2026-12-18T16:21:21.803Z",
+  "edition": "2026-12-19",
+  "updated": "2026-12-19T10:48:24.817Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,11 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "points": [
-   "Our searches of Caribbean news outlets, ministries and international agencies found no new literacy or reading stories published since yesterday’s edition, so no items were added today.",
-   "Guyana’s shift from access to quality remains the main policy signal of the week, with a new early-grades assessment and a competency-based curriculum due from 2027; no reading-specific results have yet been published.",
-   "In Barbados, the Institute of Chartered Accountants’ appeal to build a multi-sensory library at Irving Wilson School keeps reading access for learners with special needs in view.",
-   "In Jamaica, the language-of-instruction debate prompted by New York’s recognition of Jamaican Creole continues alongside the regional push on boys’ literacy after seventeen countries pledged action at the boys’ education conference.",
+   "Guyana leads this edition: a Guyana Chronicle editorial endorses the Education Ministry’s early-grades assessments as a way to catch literacy and numeracy gaps before they widen, building on the minister’s year-end shift from access to quality.",
+   "Private-sector support for reading access continues in Guyana, where the Tourism and Hospitality Association donated storybooks and textbooks to the National Library for young readers.",
+   "Elsewhere, the week’s regional threads are unchanged: Barbados’s appeal for a multi-sensory library for learners with special needs, Jamaica’s language-of-instruction debate, and follow-through on the seventeen-country pledge on boys’ education.",
    "No new Caribbean literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found this week, so the data watch is unchanged."
   ]
  },
@@ -36,6 +35,28 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-19-chronicle-thag-library-books",
+   "date": "2026-12-19",
+   "title": "THAG gifts National Library books for the festive season",
+   "source": "Guyana Chronicle",
+   "url": "https://guyanachronicle.com/2026/12/19/thag-gifts-national-library-books-for-the-festive-season",
+   "country": "GUY",
+   "topic": "Libraries and reading access",
+   "type": "news",
+   "summary": "As part of its Christmas drive, the Tourism and Hospitality Association of Guyana handed storybooks and textbooks to the National Library, with several tourism businesses contributing. The library said the donation will strengthen its collections and help readers, particularly children."
+  },
+  {
+   "id": "n-2026-12-17-chronicle-editorial-educational-investments",
+   "date": "2026-12-17",
+   "title": "Educational Investments",
+   "source": "Guyana Chronicle",
+   "url": "https://guyanachronicle.com/2026/12/17/educational-investments/",
+   "country": "GUY",
+   "topic": "Policy and investment",
+   "type": "opinion",
+   "summary": "A Guyana Chronicle editorial backs the Education Ministry’s use of early-grades assessments to spot literacy and numeracy gaps sooner, and notes the introduction of online literacy in Grades Seven and Eight. It urges that recent gains in Grade Six assessment results be sustained."
+  },
   {
    "id": "n-2026-12-16-cbc-icab-sensory-library",
    "date": "2026-12-16",
