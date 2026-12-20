@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-19",
-  "updated": "2026-12-19T15:29:35.817Z",
+  "edition": "2026-12-20",
+  "updated": "2026-12-20T10:48:00.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,11 +9,11 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "points": [
-   "Guyana leads this edition: a Guyana Chronicle editorial endorses the Education Ministry’s early-grades assessments as a way to catch literacy and numeracy gaps before they widen, building on the minister’s year-end shift from access to quality.",
-   "Private-sector support for reading access continues in Guyana, where the Tourism and Hospitality Association donated storybooks and textbooks to the National Library for young readers.",
-   "Elsewhere, the week’s regional threads are unchanged: Barbados’s appeal for a multi-sensory library for learners with special needs, Jamaica’s language-of-instruction debate, and follow-through on the seventeen-country pledge on boys’ education.",
+   "A quiet news day: searches across Jamaica, Trinidad and Tobago, Guyana, Barbados, the OECS, Belize, the Bahamas, Haiti and Suriname found no new Caribbean literacy stories published since the last edition that could be verified.",
+   "Guyana remains the week’s main thread, with the Education Ministry’s early-grades literacy and numeracy assessments and the year-end shift in emphasis from access to quality, alongside private book donations to the National Library.",
+   "Regional follow-through to watch: Barbados’s fundraising for a multi-sensory library for learners with special needs, Jamaica’s language-of-instruction debate, and the seventeen-country pledge on boys’ education.",
    "No new Caribbean literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found this week, so the data watch is unchanged."
   ]
  },
