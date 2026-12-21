@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-20",
-  "updated": "2026-12-20T15:46:50.077Z",
+  "edition": "2026-12-21",
+  "updated": "2026-12-21T10:42:38.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "points": [
-   "A quiet news day: searches across Jamaica, Trinidad and Tobago, Guyana, Barbados, the OECS, Belize, the Bahamas, Haiti and Suriname found no new Caribbean literacy stories published since the last edition that could be verified.",
-   "Guyana remains the week’s main thread, with the Education Ministry’s early-grades literacy and numeracy assessments and the year-end shift in emphasis from access to quality, alongside private book donations to the National Library.",
-   "Regional follow-through to watch: Barbados’s fundraising for a multi-sensory library for learners with special needs, Jamaica’s language-of-instruction debate, and the seventeen-country pledge on boys’ education.",
-   "No new Caribbean literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found this week, so the data watch is unchanged."
+   "Commentary, not new data, leads today: in The Gleaner, former education minister Ronald Thwaites ties weak literacy and numeracy among Jamaican school leavers to lowered expectations, keeping the high-school literacy debate alive into the holidays.",
+   "In Guyana, a Kaieteur News column shifts the reading conversation from access to habits, arguing that heavy phone reading is crowding out books and newspapers, a theme that sits beside the week's library book donations.",
+   "Beyond these two columns, this edition's searches across Trinidad and Tobago, Barbados, the Bahamas, Belize, Haiti, Suriname and the OECS found no new ministry announcements on literacy programmes or assessments since the last edition.",
+   "No new Caribbean literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found, so the data watch is unchanged."
   ]
  },
  "data_watch": [
@@ -35,6 +35,28 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-21-gleaner-thwaites-hysteresis",
+   "date": "2026-12-21",
+   "title": "Ronald Thwaites | Hysteresis: The scars we inflict on ourselves",
+   "source": "The Gleaner",
+   "url": "https://jamaica-gleaner.com/article/commentary/20261221/ronald-thwaites-hysteresis-scars-we-inflict-ourselves",
+   "country": "JAM",
+   "topic": "Secondary literacy",
+   "type": "opinion",
+   "summary": "Former education minister Ronald Thwaites argues that many Jamaican school leavers still lack adequate literacy, numeracy and character skills. He warns that lowering standards for most students while celebrating a few high achievers deepens the problem and holds back the economy."
+  },
+  {
+   "id": "n-2026-12-20-kaieteur-reading-books",
+   "date": "2026-12-20",
+   "title": "Everybody reading, but who reading books?",
+   "source": "Kaieteur News",
+   "url": "https://kaieteurnewsonline.com/2026/12/20/everybody-reading-but-who-reading-books/",
+   "country": "GUY",
+   "topic": "Reading culture",
+   "type": "opinion",
+   "summary": "A Kaieteur News column contends that Guyanese read constantly on their phones but seldom read books, so the problem is the quality rather than the amount of reading. It urges people to turn back to books and newspapers to build real understanding."
+  },
   {
    "id": "n-2026-12-19-chronicle-thag-library-books",
    "date": "2026-12-19",
