@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-21",
-  "updated": "2026-12-21T20:05:15.889Z",
+  "edition": "2026-12-22",
+  "updated": "2026-12-22T10:48:44.468Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,11 +9,11 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "points": [
-   "Commentary, not new data, leads today: in The Gleaner, former education minister Ronald Thwaites ties weak literacy and numeracy among Jamaican school leavers to lowered expectations, keeping the high-school literacy debate alive into the holidays.",
-   "In Guyana, a Kaieteur News column shifts the reading conversation from access to habits, arguing that heavy phone reading is crowding out books and newspapers, a theme that sits beside the week's library book donations.",
-   "Beyond these two columns, this edition's searches across Trinidad and Tobago, Barbados, the Bahamas, Belize, Haiti, Suriname and the OECS found no new ministry announcements on literacy programmes or assessments since the last edition.",
+   "A quiet edition: searches across Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, the OECS and CXC found no new verifiable literacy story published since the last edition, so no items were added today.",
+   "The week's conversation is still carried by commentary rather than announcements: the Thwaites column in The Gleaner on weak literacy among school leavers and the Kaieteur News column on reading habits remain the most recent pieces on the feed.",
+   "Guyana's festive-season book gifts to the National Library and the Barbados fundraiser for a multi-sensory school library are the latest practical reading initiatives on record, both from the past week.",
    "No new Caribbean literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found, so the data watch is unchanged."
   ]
  },
