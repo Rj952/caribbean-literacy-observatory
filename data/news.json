@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-22",
-  "updated": "2026-12-22T17:35:42.724Z",
+  "edition": "2026-12-23",
+  "updated": "2026-12-23T10:47:41.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,11 +9,11 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "points": [
-   "A quiet edition: searches across Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, the OECS and CXC found no new verifiable literacy story published since the last edition, so no items were added today.",
-   "The week's conversation is still carried by commentary rather than announcements: the Thwaites column in The Gleaner on weak literacy among school leavers and the Kaieteur News column on reading habits remain the most recent pieces on the feed.",
-   "Guyana's festive-season book gifts to the National Library and the Barbados fundraiser for a multi-sensory school library are the latest practical reading initiatives on record, both from the past week.",
+   "Another quiet edition: searches across Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, the OECS, CARICOM and CXC found no new verifiable Caribbean literacy story since the last edition, so no items were added today.",
+   "The most recent items on the feed remain commentary: the Thwaites column in The Gleaner on weak literacy among school leavers (21 December) and the Kaieteur News column on reading habits (20 December).",
+   "Practical reading initiatives from the past week are still the latest on record: festive-season book gifts to Guyana's National Library and a Barbados fundraiser for a multi-sensory library at the Irving Wilson School.",
    "No new Caribbean literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found, so the data watch is unchanged."
   ]
  },
