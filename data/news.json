@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-23",
-  "updated": "2026-12-23T17:25:20.581Z",
+  "edition": "2026-12-24",
+  "updated": "2026-12-24T10:47:22.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "points": [
-   "Another quiet edition: searches across Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, the OECS, CARICOM and CXC found no new verifiable Caribbean literacy story since the last edition, so no items were added today.",
-   "The most recent items on the feed remain commentary: the Thwaites column in The Gleaner on weak literacy among school leavers (21 December) and the Kaieteur News column on reading habits (20 December).",
-   "Practical reading initiatives from the past week are still the latest on record: festive-season book gifts to Guyana's National Library and a Barbados fundraiser for a multi-sensory library at the Irving Wilson School.",
-   "No new Caribbean literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found, so the data watch is unchanged."
+   "No new verifiable Caribbean literacy story was found for Christmas Eve: searches covering Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, the OECS, CARICOM and CXC turned up nothing new since the last edition, so no items were added.",
+   "A Jamaica Observer report (20 December) on the CXC staff awards was reviewed but left out because it does not deal with literacy, reading or language.",
+   "The latest items on the feed are still commentary on weak literacy among school leavers (The Gleaner, 21 December) and on reading habits (Kaieteur News, 20 December), alongside festive book gifts to Guyana's National Library.",
+   "No new literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found, so the data watch is unchanged."
   ]
  },
  "data_watch": [
