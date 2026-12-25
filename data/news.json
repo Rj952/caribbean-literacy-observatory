@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-24",
-  "updated": "2026-12-24T17:19:49.588Z",
+  "edition": "2026-12-25",
+  "updated": "2026-12-25T10:47:13.000Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "points": [
-   "No new verifiable Caribbean literacy story was found for Christmas Eve: searches covering Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, the OECS, CARICOM and CXC turned up nothing new since the last edition, so no items were added.",
-   "A Jamaica Observer report (20 December) on the CXC staff awards was reviewed but left out because it does not deal with literacy, reading or language.",
-   "The latest items on the feed are still commentary on weak literacy among school leavers (The Gleaner, 21 December) and on reading habits (Kaieteur News, 20 December), alongside festive book gifts to Guyana's National Library.",
-   "No new literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found, so the data watch is unchanged."
+   "No new verifiable Caribbean literacy story was published in the run-up to Christmas Day: searches across Jamaica, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas, Haiti, Suriname, the OECS, CARICOM and CXC found nothing new since the last edition, so no items were added.",
+   "The most recent items on the feed remain commentary on weak literacy among school leavers (The Gleaner, 21 December) and on reading habits in Guyana (Kaieteur News, 20 December), alongside festive book gifts to Guyana's National Library (19 December).",
+   "Over the past fortnight, coverage has centred on boys' education, including the CDB's call for school systems to engage boys better and the 17-country pledge at the UNESCO-backed conference in Jamaica.",
+   "No new literacy data release from the World Bank, UNESCO, UNICEF or the OECD was found this week, so the data watch is unchanged."
   ]
  },
  "data_watch": [
