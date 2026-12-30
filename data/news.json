@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-29",
-  "updated": "2026-12-29T18:07:35.002Z",
+  "edition": "2026-12-30",
+  "updated": "2026-12-30T10:48:44.313Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "points": [
-   "Jamaica's education ministry is moving from groundwork to implementation of targeted literacy and numeracy interventions, with January to March 2027 set as the period for measurable gains in schools (The Gleaner, 28 December).",
-   "New World Bank research from Haiti finds that principal-led teacher coaching in an early-grade reading programme worked about as well as coaching by external staff at lower cost, a relevant finding for scaling literacy support in resource-constrained Caribbean systems.",
-   "The World Bank's December update to the World Development Indicators (refreshed 16 December) included UNESCO Institute for Statistics education indicators, among them literacy; the Observatory has not yet confirmed whether Caribbean literacy values changed.",
-   "Regional news remains quiet over the holidays; no new literacy story from the OECS, CARICOM, CXC, Trinidad and Tobago, Barbados, Guyana, Belize, the Bahamas or Suriname was found for the past week."
+   "Jamaica's education ministry says it will measure its literacy and numeracy interventions by their effect on student results, building on the January to March 2027 implementation push reported on 28 December (The Gleaner, 30 December).",
+   "Barbados's Minister of Educational Transformation says 2027 will bring a new Education Act and a national update on literacy and numeracy standards, making Barbados one to watch for new reading benchmarks in the new year (Barbados Today, 29 December).",
+   "Barbados's National Library Service is urging parents and schools to rebuild children's reading for pleasure, arguing that leisure reading supports the skills schools are trying to raise (CBC, 29 December).",
+   "No new literacy release from UNESCO, UNICEF, the World Bank, the OECD, CXC, CARICOM or the OECS was found for the past week; the World Bank API copy available to the Observatory still lists 11 November 2026 as the last update of the Caribbean literacy series, so any effect of the 16 December WDI refresh remains unconfirmed."
   ]
  },
  "data_watch": [
@@ -35,6 +35,39 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-30-gleaner-assess-impact",
+   "date": "2026-12-30",
+   "title": "Ministry to assess impact of education improvement initiatives",
+   "source": "The Gleaner",
+   "url": "https://jamaica-gleaner.com/article/news/20261230/ministry-assess-impact-education-improvement-initiatives",
+   "country": "JAM",
+   "topic": "Literacy intervention",
+   "type": "news",
+   "summary": "Jamaica's education ministry says it will judge its school improvement work by its effect on student performance rather than by the number of programmes run. Targeted literacy and numeracy interventions, the Tactical Approach and NSLIP are to be strengthened, with assessment data guiding teaching."
+  },
+  {
+   "id": "n-2026-12-29-bt-reading-standards",
+   "date": "2026-12-29",
+   "title": "Reforms to bring new reading, maths, nutrition standards",
+   "source": "Barbados Today",
+   "url": "https://barbadostoday.bb/2026/12/29/reforms-to-bring-new-reading-maths-nutrition-standards/",
+   "country": "BRB",
+   "topic": "Literacy policy",
+   "type": "news",
+   "summary": "Barbados's Minister of Educational Transformation, Chad Blackman, says 2027 will bring a new Education Act, a revised curriculum and a national update on literacy and numeracy standards as part of the reform programme."
+  },
+  {
+   "id": "n-2026-12-29-cbc-read-for-pleasure",
+   "date": "2026-12-29",
+   "title": "National library urges children to read for pleasure",
+   "source": "CBC Barbados",
+   "url": "https://www.cbc.bb/main-stories/national-library-urges-children-to-read-for-pleasure/",
+   "country": "BRB",
+   "topic": "Reading culture",
+   "type": "news",
+   "summary": "Barbados's National Library Service is calling for more effort to get children reading for enjoyment, not only for schoolwork. Its director argues that leisure reading builds skills and urges parents to foster a love of reading early."
+  },
   {
    "id": "n-2026-12-28-gleaner-learning-gaps",
    "date": "2026-12-28",
