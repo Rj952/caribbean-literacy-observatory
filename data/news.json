@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-30",
-  "updated": "2026-12-30T17:43:56.690Z",
+  "edition": "2026-12-31",
+  "updated": "2026-12-31T10:47:58.905Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,12 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "points": [
-   "Jamaica's education ministry says it will measure its literacy and numeracy interventions by their effect on student results, building on the January to March 2027 implementation push reported on 28 December (The Gleaner, 30 December).",
-   "Barbados's Minister of Educational Transformation says 2027 will bring a new Education Act and a national update on literacy and numeracy standards, making Barbados one to watch for new reading benchmarks in the new year (Barbados Today, 29 December).",
-   "Barbados's National Library Service is urging parents and schools to rebuild children's reading for pleasure, arguing that leisure reading supports the skills schools are trying to raise (CBC, 29 December).",
-   "No new literacy release from UNESCO, UNICEF, the World Bank, the OECD, CXC, CARICOM or the OECS was found for the past week; the World Bank API copy available to the Observatory still lists 11 November 2026 as the last update of the Caribbean literacy series, so any effect of the 16 December WDI refresh remains unconfirmed."
+   "UNICEF is folding its Jamaica office and 11 other English- and Dutch-speaking Caribbean country offices into a single Kingston-hubbed multi-country office from January 2027; it says country work continues, but literacy partners in ministries should watch how education programming and data support, such as the OECS education data programme it backs, are organised under the new structure (Jamaica Observer, 30 December).",
+   "Jamaica enters 2027 with its education ministry promising to judge literacy and numeracy interventions by their effect on student results, following the January to March implementation push reported on 28 December (The Gleaner, 28 and 30 December).",
+   "Barbados has signalled a new Education Act and a national update on reading and mathematics standards for 2027, alongside a National Library Service call to rebuild children's reading for pleasure (Barbados Today and CBC, 29 December).",
+   "Searches of Caribbean outlets and of UNESCO, UNICEF, the World Bank, the OECD, CXC, CARICOM and the OECS found no new literacy data release in the past week. The Observatory's scheduled check of the World Bank literacy API did not run today, so whether the 16 December WDI refresh changed Caribbean literacy values is still unconfirmed."
   ]
  },
  "data_watch": [
@@ -35,6 +35,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-30-observer-unicef-hub",
+   "date": "2026-12-30",
+   "title": "New look UNICEF",
+   "source": "Jamaica Observer",
+   "url": "https://www.jamaicaobserver.com/2026/12/30/new-look-unicef/",
+   "country": "REGIONAL",
+   "topic": "Policy and investment",
+   "type": "news",
+   "summary": "UNICEF will merge its offices in Jamaica and 11 other English- and Dutch-speaking Caribbean countries into one multi-country office from January 2027, with Kingston as the hub. The agency says this is a cost measure, not an end to country work, and staff will remain in places such as Belize City, Bridgetown, Georgetown and Paramaribo."
+  },
   {
    "id": "n-2026-12-30-gleaner-assess-impact",
    "date": "2026-12-30",
