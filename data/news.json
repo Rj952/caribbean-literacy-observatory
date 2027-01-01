@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2026-12-31",
-  "updated": "2026-12-31T17:57:50.060Z",
+  "edition": "2027-01-01",
+  "updated": "2027-01-01T10:48:09.137Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,12 +9,13 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "points": [
-   "UNICEF is folding its Jamaica office and 11 other English- and Dutch-speaking Caribbean country offices into a single Kingston-hubbed multi-country office from January 2027; it says country work continues, but literacy partners in ministries should watch how education programming and data support, such as the OECS education data programme it backs, are organised under the new structure (Jamaica Observer, 30 December).",
-   "Jamaica enters 2027 with its education ministry promising to judge literacy and numeracy interventions by their effect on student results, following the January to March implementation push reported on 28 December (The Gleaner, 28 and 30 December).",
-   "Barbados has signalled a new Education Act and a national update on reading and mathematics standards for 2027, alongside a National Library Service call to rebuild children's reading for pleasure (Barbados Today and CBC, 29 December).",
-   "Searches of Caribbean outlets and of UNESCO, UNICEF, the World Bank, the OECD, CXC, CARICOM and the OECS found no new literacy data release in the past week. The Observatory's scheduled check of the World Bank literacy API did not run today, so whether the 16 December WDI refresh changed Caribbean literacy values is still unconfirmed."
+   "St Vincent and the Grenadines opens 2027 with literacy at the top of its education agenda: Education Minister Phillip Jackson told Parliament during the 2027 estimates debate that literacy, numeracy and reducing dropout are the ministry's priorities, with the 'Big Push' (announced in November with a goal of every child reading at grade level by Grade 6) as its principal objective (NBC Radio SVG, 31 December).",
+   "Jamaica's education ministry begins the January to March implementation push it described on 28 December, having said it will judge literacy and numeracy interventions by their effect on student results (The Gleaner, 28 and 30 December).",
+   "Barbados has signalled a new Education Act and updated reading and mathematics standards for 2027, so the content of those standards is the thing to watch in the new term (Barbados Today, 29 December).",
+   "UNICEF's new Kingston-hubbed multi-country office for Jamaica and 11 other English- and Dutch-speaking Caribbean countries takes effect this month; ministries relying on UNICEF for literacy and education data support should watch how that work is organised (Jamaica Observer, 30 December).",
+   "Searches of Caribbean outlets and of UNESCO, UNICEF, the World Bank, the OECD, CXC, CARICOM and the OECS found no new literacy data release in the past week. The Observatory's scheduled check of the World Bank literacy API did not run again today, so whether the 16 December WDI refresh changed Caribbean literacy values remains unconfirmed."
   ]
  },
  "data_watch": [
@@ -35,6 +36,17 @@
   }
  ],
  "items": [
+  {
+   "id": "n-2026-12-31-nbc-svg-2027-priorities",
+   "date": "2026-12-31",
+   "title": "Education Ministry to prioritise Literacy, Numeracy and Reducing School dropout rates in 2027",
+   "source": "NBC Radio SVG",
+   "url": "https://www.nbcsvg.com/2026/12/31/education-ministry-to-prioritise-literacy-numeracy-and-reducing-school-dropout-rates-in-2027/",
+   "country": "VCT",
+   "topic": "Literacy policy",
+   "type": "news",
+   "summary": "Reporting on Education Minister Phillip Jackson's contribution to the 2027 estimates debate, NBC Radio says literacy, numeracy and cutting school dropout are the ministry's main focus for the year, with the 'Big Push' named as its principal strategic objective."
+  },
   {
    "id": "n-2026-12-30-observer-unicef-hub",
    "date": "2026-12-30",
