@@ -1,7 +1,7 @@
 {
  "meta": {
-  "edition": "2027-01-01",
-  "updated": "2027-01-01T18:18:40.417Z",
+  "edition": "2027-01-02",
+  "updated": "2027-01-02T10:48:02.444Z",
   "method": "Searched public news and official sources for literacy and education news on the Caribbean. Summaries are written by the Observatory in its own words; headlines link to the original publisher.",
   "disclaimer": "Inclusion is not endorsement. Figures quoted in news items are reported by those sources and have not been verified by the Observatory; they do not enter the statistics dashboard until audited.",
   "schedule": "Updated daily",
@@ -9,13 +9,13 @@
   "headline_source": "GDELT DOC 2.0 API (headline, link, source and date only)"
  },
  "briefing": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "points": [
-   "St Vincent and the Grenadines opens 2027 with literacy at the top of its education agenda: Education Minister Phillip Jackson told Parliament during the 2027 estimates debate that literacy, numeracy and reducing dropout are the ministry's priorities, with the 'Big Push' (announced in November with a goal of every child reading at grade level by Grade 6) as its principal objective (NBC Radio SVG, 31 December).",
-   "Jamaica's education ministry begins the January to March implementation push it described on 28 December, having said it will judge literacy and numeracy interventions by their effect on student results (The Gleaner, 28 and 30 December).",
-   "Barbados has signalled a new Education Act and updated reading and mathematics standards for 2027, so the content of those standards is the thing to watch in the new term (Barbados Today, 29 December).",
-   "UNICEF's new Kingston-hubbed multi-country office for Jamaica and 11 other English- and Dutch-speaking Caribbean countries takes effect this month; ministries relying on UNICEF for literacy and education data support should watch how that work is organised (Jamaica Observer, 30 December).",
-   "Searches of Caribbean outlets and of UNESCO, UNICEF, the World Bank, the OECD, CXC, CARICOM and the OECS found no new literacy data release in the past week. The Observatory's scheduled check of the World Bank literacy API did not run again today, so whether the 16 December WDI refresh changed Caribbean literacy values remains unconfirmed."
+   "No new Caribbean literacy story was found in searches covering 27 December to 2 January, a holiday week; the regional agenda for the new term is still the one set in the last days of December.",
+   "Jamaica and St Vincent and the Grenadines both enter January with literacy named as the top education priority: Jamaica's ministry has said it will judge its January to March literacy and numeracy push by student results (The Gleaner, 28 and 30 December), and SVG's minister put the 'Big Push' for grade-level reading by Grade 6 at the centre of 2027 plans (NBC Radio SVG, 31 December).",
+   "In Barbados, the promised updated reading and mathematics standards under the planned new Education Act are the detail to watch as schools reopen (Barbados Today, 29 December).",
+   "Regional data capacity remains a thread to follow: UNICEF's new multi-country office for Jamaica and 11 other Caribbean countries starts this month (Jamaica Observer, 30 December), and the OECS programme with IIEP, UIS and UNICEF to strengthen education data launched in November (OECS, 27 November).",
+   "Searches of UNESCO, UNICEF, the World Bank, the OECD, CXC, CARICOM and the OECS found no new literacy data release this week. The Observatory's scheduled check of the World Bank literacy API could not run today, so whether the 16 December WDI refresh changed Caribbean values is still unconfirmed."
   ]
  },
  "data_watch": [
